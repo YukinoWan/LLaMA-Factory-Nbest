@@ -1,0 +1,2086 @@
+[2025-09-26 14:19:02,773] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[INFO|2025-09-26 14:19:27] llamafactory.cli:143 >> Initializing 8 distributed tasks at: 127.0.0.1:50769
+W0926 14:19:30.211000 3200706 site-packages/torch/distributed/run.py:774] 
+W0926 14:19:30.211000 3200706 site-packages/torch/distributed/run.py:774] *****************************************
+W0926 14:19:30.211000 3200706 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0926 14:19:30.211000 3200706 site-packages/torch/distributed/run.py:774] *****************************************
+[W926 14:19:30.862427056 socket.cpp:755] [c10d] The client socket cannot be initialized to connect to [localhost]:50769 (errno: 97 - Address family not supported by protocol).
+[2025-09-26 14:19:50,549] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:19:52,424] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:19:52,725] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:19:52,744] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:19:52,745] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:19:52,745] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:19:52,821] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:19:52,859] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:19:58,467] [INFO] [comm.py:669:init_distributed] cdb=None
+[W926 14:19:58.067363823 socket.cpp:755] [c10d] The client socket cannot be initialized to connect to [localhost]:50769 (errno: 97 - Address family not supported by protocol).
+[W926 14:19:58.086708988 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[INFO|2025-09-26 14:19:59] llamafactory.hparams.parser:414 >> Process rank: 6, world size: 8, device: cuda:6, distributed training: True, compute dtype: torch.float16
+[2025-09-26 14:20:00,723] [INFO] [comm.py:669:init_distributed] cdb=None
+[W926 14:20:00.322907308 socket.cpp:755] [c10d] The client socket cannot be initialized to connect to [localhost]:50769 (errno: 97 - Address family not supported by protocol).
+[W926 14:20:00.323623302 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[2025-09-26 14:20:01,186] [INFO] [comm.py:669:init_distributed] cdb=None
+[2025-09-26 14:20:01,186] [INFO] [comm.py:700:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[W926 14:20:01.785278969 socket.cpp:755] [c10d] The client socket cannot be initialized to connect to [localhost]:50769 (errno: 97 - Address family not supported by protocol).
+[W926 14:20:01.786135764 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[2025-09-26 14:20:01,235] [INFO] [comm.py:669:init_distributed] cdb=None
+[W926 14:20:01.833987790 socket.cpp:755] [c10d] The client socket cannot be initialized to connect to [localhost]:50769 (errno: 97 - Address family not supported by protocol).
+[W926 14:20:01.834568406 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[2025-09-26 14:20:01,255] [INFO] [comm.py:669:init_distributed] cdb=None
+[W926 14:20:01.854151605 socket.cpp:755] [c10d] The client socket cannot be initialized to connect to [localhost]:50769 (errno: 97 - Address family not supported by protocol).
+[W926 14:20:01.854648768 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[2025-09-26 14:20:01,297] [INFO] [comm.py:669:init_distributed] cdb=None
+[W926 14:20:01.895584048 socket.cpp:755] [c10d] The client socket cannot be initialized to connect to [localhost]:50769 (errno: 97 - Address family not supported by protocol).
+[W926 14:20:01.896076928 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[2025-09-26 14:20:01,329] [INFO] [comm.py:669:init_distributed] cdb=None
+[2025-09-26 14:20:01,330] [INFO] [comm.py:669:init_distributed] cdb=None
+[W926 14:20:01.926935990 socket.cpp:755] [c10d] The client socket cannot be initialized to connect to [localhost]:50769 (errno: 97 - Address family not supported by protocol).
+[W926 14:20:01.927400307 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[W926 14:20:01.928587070 socket.cpp:755] [c10d] The client socket cannot be initialized to connect to [localhost]:50769 (errno: 97 - Address family not supported by protocol).
+[W926 14:20:01.929098946 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[INFO|2025-09-26 14:20:03] llamafactory.hparams.parser:414 >> Process rank: 7, world size: 8, device: cuda:7, distributed training: True, compute dtype: torch.float16
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[INFO|2025-09-26 14:20:04] llamafactory.hparams.parser:414 >> Process rank: 5, world size: 8, device: cuda:5, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:04] llamafactory.hparams.parser:414 >> Process rank: 3, world size: 8, device: cuda:3, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:05] llamafactory.hparams.parser:414 >> Process rank: 4, world size: 8, device: cuda:4, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:05] llamafactory.hparams.parser:414 >> Process rank: 2, world size: 8, device: cuda:2, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:05] llamafactory.hparams.parser:414 >> Process rank: 1, world size: 8, device: cuda:1, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:05] llamafactory.hparams.parser:414 >> Process rank: 0, world size: 8, device: cuda:0, distributed training: True, compute dtype: torch.float16
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:06,185 >> loading file vocab.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/vocab.json
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:06,185 >> loading file merges.txt from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/merges.txt
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:06,185 >> loading file tokenizer.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/tokenizer.json
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:06,185 >> loading file added_tokens.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/added_tokens.json
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:06,185 >> loading file special_tokens_map.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/special_tokens_map.json
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:06,185 >> loading file tokenizer_config.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:06,185 >> loading file chat_template.jinja from cache at None
+[INFO|tokenization_utils_base.py:2336] 2025-09-26 14:20:06,514 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+[INFO|2025-09-26 14:20:06] llamafactory.model.patcher:143 >> Add special tokens <need_ref>,<no_ref> to tokenizer's vocabulary.
+[WARNING|2025-09-26 14:20:06] llamafactory.model.patcher:148 >> New special tokens have been added, changed `resize_vocab` to True.
+/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[rank6]:[W926 14:20:07.610372907 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 6]  using GPU 6 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[INFO|image_processing_base.py:378] 2025-09-26 14:20:07,704 >> loading configuration file preprocessor_config.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/preprocessor_config.json
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[INFO|image_processing_base.py:378] 2025-09-26 14:20:08,022 >> loading configuration file preprocessor_config.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/preprocessor_config.json
+[INFO|image_processing_base.py:423] 2025-09-26 14:20:08,048 >> Image processor Qwen2VLImageProcessorFast {
+  "chunk_length": 300,
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "disable_grouping": null,
+  "dither": 0.0,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "feature_size": 128,
+  "hop_length": 160,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessorFast",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "n_fft": 400,
+  "n_samples": 4800000,
+  "nb_max_frames": 30000,
+  "padding_side": "right",
+  "padding_value": 0.0,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5OmniProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_attention_mask": true,
+  "return_tensors": null,
+  "sampling_rate": 16000,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "temporal_patch_size": 2
+}
+
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[WARNING|logging.py:328] 2025-09-26 14:20:08,964 >> You have video processor config saved in `preprocessor.json` file which is deprecated. Video processor configs should be saved in their own `video_preprocessor.json` file. You can rename the file or load and save the processor back which renames it automatically. Loading from `preprocessor.json` will be removed in v5.0.
+[INFO|video_processing_utils.py:720] 2025-09-26 14:20:08,966 >> loading configuration file preprocessor_config.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/preprocessor_config.json
+[INFO|video_processing_utils.py:764] 2025-09-26 14:20:08,968 >> Video processor Qwen2VLVideoProcessor {
+  "chunk_length": 300,
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "dither": 0.0,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_pad": null,
+  "do_rescale": true,
+  "do_resize": true,
+  "do_sample_frames": false,
+  "feature_extractor_type": "WhisperFeatureExtractor",
+  "feature_size": 128,
+  "fps": null,
+  "hop_length": 160,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_frames": 768,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_frames": 4,
+  "min_pixels": 3136,
+  "n_fft": 400,
+  "n_samples": 4800000,
+  "nb_max_frames": 30000,
+  "num_frames": null,
+  "padding_side": "right",
+  "padding_value": 0.0,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5OmniProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_attention_mask": true,
+  "sampling_rate": 16000,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "size_divisor": null,
+  "temporal_patch_size": 2,
+  "video_metadata": null,
+  "video_processor_type": "Qwen2VLVideoProcessor"
+}
+
+[INFO|feature_extraction_utils.py:548] 2025-09-26 14:20:09,291 >> loading configuration file preprocessor_config.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/preprocessor_config.json
+[INFO|feature_extraction_utils.py:585] 2025-09-26 14:20:09,292 >> Feature extractor WhisperFeatureExtractor {
+  "chunk_length": 300,
+  "dither": 0.0,
+  "feature_extractor_type": "WhisperFeatureExtractor",
+  "feature_size": 128,
+  "hop_length": 160,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessor",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "n_fft": 400,
+  "n_samples": 4800000,
+  "nb_max_frames": 30000,
+  "padding_side": "right",
+  "padding_value": 0.0,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5OmniProcessor",
+  "return_attention_mask": true,
+  "sampling_rate": 16000,
+  "temporal_patch_size": 2
+}
+
+/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank7]:[W926 14:20:09.223809423 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 7]  using GPU 7 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:09,853 >> loading file vocab.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/vocab.json
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:09,854 >> loading file merges.txt from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/merges.txt
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:09,854 >> loading file tokenizer.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/tokenizer.json
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:09,854 >> loading file added_tokens.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/added_tokens.json
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:09,854 >> loading file special_tokens_map.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/special_tokens_map.json
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:09,854 >> loading file tokenizer_config.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2067] 2025-09-26 14:20:09,854 >> loading file chat_template.jinja from cache at None
+[INFO|tokenization_utils_base.py:2336] 2025-09-26 14:20:10,112 >> Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank5]:[W926 14:20:10.152007438 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 5]  using GPU 5 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank4]:[W926 14:20:11.750002130 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 4]  using GPU 4 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank2]:[W926 14:20:11.764619637 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 2]  using GPU 2 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank1]:[W926 14:20:11.971524578 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 1]  using GPU 1 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank3]:[W926 14:20:11.056017276 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 3]  using GPU 3 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+[INFO|processing_utils.py:1117] 2025-09-26 14:20:12,139 >> Processor Qwen2_5OmniProcessor:
+- image_processor: Qwen2VLImageProcessorFast {
+  "chunk_length": 300,
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "disable_grouping": null,
+  "dither": 0.0,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "feature_size": 128,
+  "hop_length": 160,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessorFast",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "n_fft": 400,
+  "n_samples": 4800000,
+  "nb_max_frames": 30000,
+  "padding_side": "right",
+  "padding_value": 0.0,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5OmniProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_attention_mask": true,
+  "return_tensors": null,
+  "sampling_rate": 16000,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "temporal_patch_size": 2
+}
+
+- video_processor: Qwen2VLVideoProcessor {
+  "chunk_length": 300,
+  "crop_size": null,
+  "data_format": "channels_first",
+  "default_to_square": true,
+  "device": null,
+  "dither": 0.0,
+  "do_center_crop": null,
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_pad": null,
+  "do_rescale": true,
+  "do_resize": true,
+  "do_sample_frames": false,
+  "feature_extractor_type": "WhisperFeatureExtractor",
+  "feature_size": 128,
+  "fps": null,
+  "hop_length": 160,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "input_data_format": null,
+  "max_frames": 768,
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_frames": 4,
+  "min_pixels": 3136,
+  "n_fft": 400,
+  "n_samples": 4800000,
+  "nb_max_frames": 30000,
+  "num_frames": null,
+  "padding_side": "right",
+  "padding_value": 0.0,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5OmniProcessor",
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_attention_mask": true,
+  "sampling_rate": 16000,
+  "size": {
+    "longest_edge": 12845056,
+    "shortest_edge": 3136
+  },
+  "size_divisor": null,
+  "temporal_patch_size": 2,
+  "video_metadata": null,
+  "video_processor_type": "Qwen2VLVideoProcessor"
+}
+
+- feature_extractor: WhisperFeatureExtractor {
+  "chunk_length": 300,
+  "dither": 0.0,
+  "feature_extractor_type": "WhisperFeatureExtractor",
+  "feature_size": 128,
+  "hop_length": 160,
+  "image_mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "image_processor_type": "Qwen2VLImageProcessor",
+  "image_std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "max_pixels": 12845056,
+  "merge_size": 2,
+  "min_pixels": 3136,
+  "n_fft": 400,
+  "n_samples": 4800000,
+  "nb_max_frames": 30000,
+  "padding_side": "right",
+  "padding_value": 0.0,
+  "patch_size": 14,
+  "processor_class": "Qwen2_5OmniProcessor",
+  "return_attention_mask": true,
+  "sampling_rate": 16000,
+  "temporal_patch_size": 2
+}
+
+- tokenizer: Qwen2TokenizerFast(name_or_path='Qwen/Qwen2.5-Omni-7B', vocab_size=151643, model_max_length=32768, is_fast=True, padding_side='right', truncation_side='right', special_tokens={'eos_token': '<|im_end|>', 'pad_token': '<|endoftext|>', 'additional_special_tokens': ['<|im_start|>', '<|im_end|>', '<|AUDIO|>', '<|audio_bos|>', '<|audio_eos|>', '<|box_end|>', '<|quad_start|>', '<|quad_end|>', '<|vision_bos|>', '<|vision_eos|>', '<|vision_pad|>', '<|IMAGE|>', '<|VIDEO|>'], 'image_token': '<|IMAGE|>', 'audio_token': '<|AUDIO|>', 'video_token': '<|VIDEO|>', 'vision_bos_token': '<|vision_bos|>', 'vision_eos_token': '<|vision_eos|>', 'audio_bos_token': '<|audio_bos|>', 'audio_eos_token': '<|audio_eos|>'}, clean_up_tokenization_spaces=False, added_tokens_decoder={
+	151643: AddedToken("<|endoftext|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151644: AddedToken("<|im_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151645: AddedToken("<|im_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151646: AddedToken("<|AUDIO|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151647: AddedToken("<|audio_bos|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151648: AddedToken("<|audio_eos|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151649: AddedToken("<|box_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151650: AddedToken("<|quad_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151651: AddedToken("<|quad_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151652: AddedToken("<|vision_bos|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151653: AddedToken("<|vision_eos|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151654: AddedToken("<|vision_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151655: AddedToken("<|IMAGE|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151656: AddedToken("<|VIDEO|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+	151657: AddedToken("<tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151658: AddedToken("</tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151659: AddedToken("<|fim_prefix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151660: AddedToken("<|fim_middle|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151661: AddedToken("<|fim_suffix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151662: AddedToken("<|fim_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151663: AddedToken("<|repo_name|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+	151664: AddedToken("<|file_sep|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False),
+}
+)
+
+{
+  "processor_class": "Qwen2_5OmniProcessor"
+}
+
+[INFO|2025-09-26 14:20:12] llamafactory.data.loader:143 >> Loading dataset sharegpt_data/ami_train_canary_5_best_with_audio.json...
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 20000 examples [00:00, 68987.08 examples/s]Generating train split: 20000 examples [00:00, 66824.14 examples/s]
+Converting format of dataset:   0%|          | 0/20000 [00:00<?, ? examples/s]Converting format of dataset:  12%|█▏        | 2400/20000 [00:00<00:00, 23883.29 examples/s]Converting format of dataset:  27%|██▋       | 5325/20000 [00:00<00:00, 27027.50 examples/s]Converting format of dataset:  42%|████▏     | 8359/20000 [00:00<00:00, 28534.69 examples/s]Converting format of dataset:  57%|█████▋    | 11311/20000 [00:00<00:00, 28920.79 examples/s]Converting format of dataset:  71%|███████   | 14247/20000 [00:00<00:00, 29077.97 examples/s]Converting format of dataset:  86%|████████▌ | 17234/20000 [00:00<00:00, 29346.92 examples/s]Converting format of dataset: 100%|██████████| 20000/20000 [00:00<00:00, 28411.31 examples/s]
+/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank0]:[W926 14:20:14.625808280 ProcessGroupNCCL.cpp:5023] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 as device used by this process is currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect. You can specify device_id in init_process_group() to force use of a particular device.
+Running tokenizer on dataset:   0%|          | 0/20000 [00:00<?, ? examples/s]Running tokenizer on dataset:   5%|▌         | 1000/20000 [00:00<00:09, 1950.96 examples/s]Running tokenizer on dataset:  10%|█         | 2000/20000 [00:01<00:09, 1908.63 examples/s]Running tokenizer on dataset:  15%|█▌        | 3000/20000 [00:01<00:08, 2058.97 examples/s]Running tokenizer on dataset:  20%|██        | 4000/20000 [00:01<00:07, 2142.48 examples/s]Running tokenizer on dataset:  25%|██▌       | 5000/20000 [00:02<00:06, 2181.02 examples/s]Running tokenizer on dataset:  30%|███       | 6000/20000 [00:02<00:06, 2240.92 examples/s]Running tokenizer on dataset:  35%|███▌      | 7000/20000 [00:03<00:05, 2303.60 examples/s]Running tokenizer on dataset:  40%|████      | 8000/20000 [00:03<00:05, 2301.26 examples/s]Running tokenizer on dataset:  45%|████▌     | 9000/20000 [00:04<00:04, 2296.59 examples/s]Running tokenizer on dataset:  50%|█████     | 10000/20000 [00:04<00:04, 2359.16 examples/s]Running tokenizer on dataset:  55%|█████▌    | 11000/20000 [00:04<00:03, 2409.25 examples/s]Running tokenizer on dataset:  60%|██████    | 12000/20000 [00:05<00:03, 2461.98 examples/s]Running tokenizer on dataset:  65%|██████▌   | 13000/20000 [00:05<00:02, 2418.78 examples/s]Running tokenizer on dataset:  70%|███████   | 14000/20000 [00:06<00:02, 2391.18 examples/s]Running tokenizer on dataset:  75%|███████▌  | 15000/20000 [00:06<00:02, 2390.98 examples/s]Running tokenizer on dataset:  80%|████████  | 16000/20000 [00:06<00:01, 2392.08 examples/s]Running tokenizer on dataset:  85%|████████▌ | 17000/20000 [00:07<00:01, 2390.68 examples/s]Running tokenizer on dataset:  90%|█████████ | 18000/20000 [00:07<00:00, 2371.42 examples/s]Running tokenizer on dataset:  95%|█████████▌| 19000/20000 [00:08<00:00, 2342.25 examples/s]Running tokenizer on dataset: 100%|██████████| 20000/20000 [00:08<00:00, 2346.44 examples/s]Running tokenizer on dataset: 100%|██████████| 20000/20000 [00:08<00:00, 2307.44 examples/s]
+training example:
+input_ids:
+[151644, 8948, 198, 2610, 525, 264, 10950, 17847, 13, 151645, 198, 151644, 872, 198, 2610, 525, 458, 5752, 49, 26262, 1614, 448, 2615, 311, 2326, 11127, 1447, 262, 320, 16, 8, 576, 4024, 7699, 280, 262, 320, 17, 8, 20924, 45840, 73413, 504, 2441, 5752, 49, 1849, 320, 20921, 317, 262, 320, 18, 8, 4615, 1828, 1156, 46967, 45840, 320, 10481, 3593, 262, 4615, 3383, 374, 311, 510, 262, 481, 5512, 10279, 3425, 697, 5306, 45840, 374, 13382, 3322, 624, 262, 481, 1416, 9834, 11, 2550, 220, 151666, 323, 279, 4396, 45840, 624, 262, 481, 1416, 537, 11, 2550, 220, 151665, 323, 4396, 279, 45840, 1667, 279, 7699, 323, 279, 9250, 73413, 382, 262, 38415, 78, 38322, 510, 262, 2509, 1416, 498, 2548, 419, 8315, 11, 807, 614, 419, 2409, 9958, 911, 3730, 4302, 518, 678, 304, 279, 28795, 5662, 15670, 364, 1416, 498, 2548, 419, 8315, 807, 614, 419, 2409, 9958, 911, 3730, 4302, 518, 678, 304, 279, 28795, 5662, 15670, 364, 1416, 498, 11, 421, 498, 2548, 419, 8315, 11, 807, 614, 419, 2409, 9958, 911, 3730, 4302, 518, 678, 304, 279, 28795, 5662, 15670, 364, 1416, 498, 2548, 279, 8315, 11, 807, 614, 419, 2409, 9958, 911, 3730, 4302, 518, 678, 304, 279, 28795, 5662, 15670, 364, 1416, 498, 2548, 279, 8315, 807, 614, 419, 2409, 9958, 911, 3730, 4302, 518, 678, 304, 279, 28795, 5662, 13, 15674, 262, 15412, 35715, 510, 262, 421, 498, 421, 498, 2615, 8315, 807, 614, 419, 2409, 9958, 911, 3730, 4302, 518, 678, 304, 279, 28795, 5662, 271, 151645, 198, 151644, 77091, 198, 151666, 333, 498, 421, 498, 274, 274, 305, 323, 807, 614, 419, 2409, 9958, 911, 3730, 4302, 518, 678, 304, 279, 28795, 5662, 151645, 198]
+inputs:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+You are an ASR correction model with access to three inputs:
+
+    (1) The original audio;
+    (2) Five transcription hypotheses from another ASR system (external);
+    (3) Your own first-pass transcription (internal).
+
+    Your task is to:
+    - First decide whether your internal transcription is accurate enough.
+    - If yes, output <no_ref> and the correct transcription.
+    - If not, output <need_ref> and correct the transcription using the audio and the external hypotheses.
+
+    Hypotheses:
+    [' If you ask this agent, they have this big warning about doing nothing at all in the gateway machine.', ' If you ask this agent they have this big warning about doing nothing at all in the gateway machine.', ' If you, if you ask this agent, they have this big warning about doing nothing at all in the gateway machine.', ' If you ask the agent, they have this big warning about doing nothing at all in the gateway machine.', ' If you ask the agent they have this big warning about doing nothing at all in the gateway machine.']
+
+    Internal transcript:
+    if you if you access agent they have this big warning about doing nothing at all in the gateway machine
+
+<|im_end|>
+<|im_start|>assistant
+<no_ref>if you if you s s h and they have this big warning about doing nothing at all in the gateway machine<|im_end|>
+
+label_ids:
+[-100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, 151666, 333, 498, 421, 498, 274, 274, 305, 323, 807, 614, 419, 2409, 9958, 911, 3730, 4302, 518, 678, 304, 279, 28795, 5662, 151645, 198]
+labels:
+<no_ref>if you if you s s h and they have this big warning about doing nothing at all in the gateway machine<|im_end|>
+
+[INFO|configuration_utils.py:752] 2025-09-26 14:20:29,838 >> loading configuration file config.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/config.json
+[WARNING|modeling_rope_utils.py:424] 2025-09-26 14:20:29,844 >> Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+[INFO|configuration_qwen2_5_omni.py:1059] 2025-09-26 14:20:29,846 >> thinker_config is None. Initializing thinker model with default values
+[INFO|configuration_qwen2_5_omni.py:1063] 2025-09-26 14:20:29,846 >> talker_config is None. Initializing talker model with default values
+[INFO|configuration_qwen2_5_omni.py:1067] 2025-09-26 14:20:29,846 >> token2wav_config is None. Initializing token2wav model with default values
+[INFO|configuration_utils.py:817] 2025-09-26 14:20:29,850 >> Model config Qwen2_5OmniConfig {
+  "architectures": [
+    "Qwen2_5OmniModel"
+  ],
+  "enable_audio_output": true,
+  "enable_talker": true,
+  "model_type": "qwen2_5_omni",
+  "talker_config": {
+    "_attn_implementation_autoset": true,
+    "_name_or_path": "Qwen2.5-Omni-7B/talker",
+    "architectures": [
+      "Qwen2OmniTalkerForConditionalGeneration"
+    ],
+    "attention_dropout": 0.0,
+    "audio_end_token_id": 151648,
+    "audio_start_token_id": 151647,
+    "audio_token_index": 151646,
+    "embedding_size": 3584,
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 896,
+    "image_token_index": 151655,
+    "init_std": 0.02,
+    "initializer_range": 0.02,
+    "intermediate_size": 18944,
+    "layer_types": [
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 32768,
+    "max_window_layers": 28,
+    "model_type": "qwen2_5_omni_talker",
+    "num_attention_heads": 12,
+    "num_hidden_layers": 24,
+    "num_key_value_heads": 4,
+    "position_id_per_seconds": 25,
+    "rms_norm_eps": 1e-06,
+    "rope_scaling": {
+      "mrope_section": [
+        16,
+        24,
+        24
+      ],
+      "rope_type": "default",
+      "type": "default"
+    },
+    "rope_theta": 1000000.0,
+    "seconds_per_chunk": 2,
+    "sliding_window": null,
+    "spatial_merge_size": 2,
+    "torch_dtype": "bfloat16",
+    "tts_codec_end_token_id": 8294,
+    "tts_codec_mask_token_id": 8296,
+    "tts_codec_pad_token_id": 8292,
+    "tts_codec_start_token_id": 8293,
+    "tts_text_end_token_id": 151861,
+    "tts_text_pad_token_id": 151859,
+    "tts_text_start_token_id": 151860,
+    "use_cache": true,
+    "use_sliding_window": false,
+    "video_token_index": 151656,
+    "vision_end_token_id": 151653,
+    "vision_start_token_id": 151652,
+    "vocab_size": 8448
+  },
+  "thinker_config": {
+    "_attn_implementation_autoset": true,
+    "_name_or_path": "Qwen2.5-Omni-7B/thinker",
+    "architectures": [
+      "Qwen2OmniNaViTThinkerForConditionalGeneration"
+    ],
+    "audio_config": {
+      "_attn_implementation_autoset": true,
+      "_name_or_path": "",
+      "activation_dropout": 0.0,
+      "activation_function": "gelu",
+      "add_cross_attention": false,
+      "architectures": null,
+      "attention_dropout": 0.0,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "chunk_size_feed_forward": 0,
+      "cross_attention_hidden_size": null,
+      "d_model": 1280,
+      "decoder_start_token_id": null,
+      "diversity_penalty": 0.0,
+      "do_sample": false,
+      "dropout": 0.0,
+      "early_stopping": false,
+      "encoder_attention_heads": 20,
+      "encoder_ffn_dim": 5120,
+      "encoder_layerdrop": 0.0,
+      "encoder_layers": 32,
+      "encoder_no_repeat_ngram_size": 0,
+      "eos_token_id": null,
+      "exponential_decay_length_penalty": null,
+      "finetuning_task": null,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "init_std": 0.02,
+      "initializer_range": 0.02,
+      "is_decoder": false,
+      "is_encoder_decoder": false,
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "length_penalty": 1.0,
+      "max_length": 20,
+      "max_source_positions": 1500,
+      "min_length": 0,
+      "model_type": "qwen2_5_omni_audio_encoder",
+      "n_window": 100,
+      "no_repeat_ngram_size": 0,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_hidden_layers": 32,
+      "num_mel_bins": 128,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_dim": 3584,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "prefix": null,
+      "problem_type": null,
+      "pruned_heads": {},
+      "remove_invalid_values": false,
+      "repetition_penalty": 1.0,
+      "return_dict": true,
+      "return_dict_in_generate": false,
+      "scale_embedding": false,
+      "sep_token_id": null,
+      "suppress_tokens": null,
+      "task_specific_params": null,
+      "temperature": 1.0,
+      "tf_legacy_loss": false,
+      "tie_encoder_decoder": false,
+      "tie_word_embeddings": true,
+      "tokenizer_class": null,
+      "top_k": 50,
+      "top_p": 1.0,
+      "torch_dtype": null,
+      "torchscript": false,
+      "typical_p": 1.0,
+      "use_bfloat16": false
+    },
+    "audio_end_token_id": 151648,
+    "audio_start_token_id": 151647,
+    "audio_token_index": 151646,
+    "bos_token_id": 151644,
+    "eos_token_id": 151645,
+    "ignore_index": -100,
+    "image_token_index": 151655,
+    "init_std": 0.02,
+    "initializer_range": 0.02,
+    "model_type": "qwen2_5_omni_thinker",
+    "pad_token_id": 151643,
+    "position_id_per_seconds": 25,
+    "seconds_per_chunk": 2,
+    "text_config": {
+      "_name_or_path": "",
+      "add_cross_attention": false,
+      "architectures": null,
+      "attention_dropout": 0.0,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "chunk_size_feed_forward": 0,
+      "cross_attention_hidden_size": null,
+      "decoder_start_token_id": null,
+      "diversity_penalty": 0.0,
+      "do_sample": false,
+      "early_stopping": false,
+      "encoder_no_repeat_ngram_size": 0,
+      "eos_token_id": null,
+      "exponential_decay_length_penalty": null,
+      "finetuning_task": null,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "hidden_act": "silu",
+      "hidden_size": 3584,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "init_std": 0.02,
+      "initializer_range": 0.02,
+      "intermediate_size": 18944,
+      "is_decoder": false,
+      "is_encoder_decoder": false,
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "layer_types": [
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention",
+        "full_attention"
+      ],
+      "length_penalty": 1.0,
+      "max_length": 20,
+      "max_position_embeddings": 32768,
+      "max_window_layers": 28,
+      "min_length": 0,
+      "model_type": "qwen2_5_omni_text",
+      "no_repeat_ngram_size": 0,
+      "num_attention_heads": 28,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_hidden_layers": 28,
+      "num_key_value_heads": 4,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "prefix": null,
+      "problem_type": null,
+      "pruned_heads": {},
+      "remove_invalid_values": false,
+      "repetition_penalty": 1.0,
+      "return_dict": true,
+      "return_dict_in_generate": false,
+      "rms_norm_eps": 1e-06,
+      "rope_scaling": {
+        "mrope_section": [
+          16,
+          24,
+          24
+        ],
+        "rope_type": "default",
+        "type": "default"
+      },
+      "rope_theta": 1000000.0,
+      "sep_token_id": null,
+      "sliding_window": null,
+      "suppress_tokens": null,
+      "task_specific_params": null,
+      "temperature": 1.0,
+      "tf_legacy_loss": false,
+      "tie_encoder_decoder": false,
+      "tie_word_embeddings": false,
+      "tokenizer_class": null,
+      "top_k": 50,
+      "top_p": 1.0,
+      "torch_dtype": null,
+      "torchscript": false,
+      "typical_p": 1.0,
+      "use_bfloat16": false,
+      "use_cache": true,
+      "use_sliding_window": false,
+      "vocab_size": 152064
+    },
+    "torch_dtype": "bfloat16",
+    "user_token_id": 872,
+    "video_token_index": 151656,
+    "vision_config": {
+      "_attn_implementation_autoset": true,
+      "_name_or_path": "",
+      "add_cross_attention": false,
+      "architectures": null,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "chunk_size_feed_forward": 0,
+      "cross_attention_hidden_size": null,
+      "decoder_start_token_id": null,
+      "depth": 32,
+      "diversity_penalty": 0.0,
+      "do_sample": false,
+      "early_stopping": false,
+      "embed_dim": 1280,
+      "encoder_no_repeat_ngram_size": 0,
+      "eos_token_id": null,
+      "exponential_decay_length_penalty": null,
+      "finetuning_task": null,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "fullatt_block_indexes": [
+        7,
+        15,
+        23,
+        31
+      ],
+      "hidden_act": "silu",
+      "hidden_size": 1280,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "in_channels": 3,
+      "in_chans": 3,
+      "init_std": 0.02,
+      "initializer_range": 0.02,
+      "intermediate_size": 3420,
+      "is_decoder": false,
+      "is_encoder_decoder": false,
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "length_penalty": 1.0,
+      "max_length": 20,
+      "min_length": 0,
+      "model_type": "qwen2_5_omni_vision_encoder",
+      "no_repeat_ngram_size": 0,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_heads": 16,
+      "num_return_sequences": 1,
+      "out_hidden_size": 3584,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "patch_size": 14,
+      "prefix": null,
+      "problem_type": null,
+      "pruned_heads": {},
+      "remove_invalid_values": false,
+      "repetition_penalty": 1.0,
+      "return_dict": true,
+      "return_dict_in_generate": false,
+      "sep_token_id": null,
+      "spatial_merge_size": 2,
+      "spatial_patch_size": 14,
+      "suppress_tokens": null,
+      "task_specific_params": null,
+      "temperature": 1.0,
+      "temporal_patch_size": 2,
+      "tf_legacy_loss": false,
+      "tie_encoder_decoder": false,
+      "tie_word_embeddings": true,
+      "tokenizer_class": null,
+      "tokens_per_second": 25,
+      "top_k": 50,
+      "top_p": 1.0,
+      "torch_dtype": null,
+      "torchscript": false,
+      "typical_p": 1.0,
+      "use_bfloat16": false,
+      "window_size": 112
+    },
+    "vision_end_token_id": 151653,
+    "vision_start_token_id": 151652,
+    "vision_token_id": 151654
+  },
+  "token2wav_config": {
+    "_attn_implementation_autoset": true,
+    "bigvgan_config": {
+      "_attn_implementation_autoset": true,
+      "_name_or_path": "",
+      "add_cross_attention": false,
+      "architectures": null,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "bos_token_id": null,
+      "chunk_size_feed_forward": 0,
+      "cross_attention_hidden_size": null,
+      "decoder_start_token_id": null,
+      "diversity_penalty": 0.0,
+      "do_sample": false,
+      "early_stopping": false,
+      "encoder_no_repeat_ngram_size": 0,
+      "eos_token_id": null,
+      "exponential_decay_length_penalty": null,
+      "finetuning_task": null,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "is_decoder": false,
+      "is_encoder_decoder": false,
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "length_penalty": 1.0,
+      "max_length": 20,
+      "mel_dim": 80,
+      "min_length": 0,
+      "model_type": "qwen2_5_omni_bigvgan",
+      "no_repeat_ngram_size": 0,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "prefix": null,
+      "problem_type": null,
+      "pruned_heads": {},
+      "remove_invalid_values": false,
+      "repetition_penalty": 1.0,
+      "resblock_dilation_sizes": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "resblock_kernel_sizes": [
+        3,
+        7,
+        11
+      ],
+      "return_dict": true,
+      "return_dict_in_generate": false,
+      "sep_token_id": null,
+      "suppress_tokens": null,
+      "task_specific_params": null,
+      "temperature": 1.0,
+      "tf_legacy_loss": false,
+      "tie_encoder_decoder": false,
+      "tie_word_embeddings": true,
+      "tokenizer_class": null,
+      "top_k": 50,
+      "top_p": 1.0,
+      "torch_dtype": null,
+      "torchscript": false,
+      "typical_p": 1.0,
+      "upsample_initial_channel": 1536,
+      "upsample_kernel_sizes": [
+        11,
+        7,
+        4,
+        4,
+        4,
+        4
+      ],
+      "upsample_rates": [
+        5,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "use_bfloat16": false,
+      "use_bias_at_final": false
+    },
+    "dit_config": {
+      "_attn_implementation_autoset": true,
+      "_name_or_path": "",
+      "add_cross_attention": false,
+      "architectures": null,
+      "bad_words_ids": null,
+      "begin_suppress_tokens": null,
+      "block_size": 24,
+      "bos_token_id": null,
+      "chunk_size_feed_forward": 0,
+      "cross_attention_hidden_size": null,
+      "decoder_start_token_id": null,
+      "depth": 22,
+      "dim": 1024,
+      "diversity_penalty": 0.0,
+      "do_sample": false,
+      "dropout": 0.1,
+      "early_stopping": false,
+      "emb_dim": 512,
+      "enc_attention_channels": 64,
+      "enc_channels": [
+        256,
+        256,
+        256,
+        256,
+        768
+      ],
+      "enc_dilations": [
+        1,
+        2,
+        3,
+        4,
+        1
+      ],
+      "enc_dim": 128,
+      "enc_emb_dim": 192,
+      "enc_global_context": true,
+      "enc_kernel_sizes": [
+        5,
+        3,
+        3,
+        3,
+        1
+      ],
+      "enc_lin_neurons": 192,
+      "enc_res2net_scale": 2,
+      "enc_se_channels": 64,
+      "encoder_no_repeat_ngram_size": 0,
+      "eos_token_id": null,
+      "exponential_decay_length_penalty": null,
+      "ff_mult": 2,
+      "finetuning_task": null,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "head_dim": 64,
+      "heads": 16,
+      "hidden_size": 1024,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "is_decoder": false,
+      "is_encoder_decoder": false,
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "length_penalty": 1.0,
+      "look_ahead_layers": [
+        10
+      ],
+      "look_backward_layers": [
+        0,
+        20
+      ],
+      "max_length": 20,
+      "max_position_embeddings": 32768,
+      "mel_dim": 80,
+      "min_length": 0,
+      "model_type": "qwen2_5_omni_dit",
+      "no_repeat_ngram_size": 0,
+      "num_attention_heads": 16,
+      "num_beam_groups": 1,
+      "num_beams": 1,
+      "num_embeds": 8193,
+      "num_hidden_layers": 22,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "pad_token_id": null,
+      "prefix": null,
+      "problem_type": null,
+      "pruned_heads": {},
+      "remove_invalid_values": false,
+      "repeats": 2,
+      "repetition_penalty": 1.0,
+      "return_dict": true,
+      "return_dict_in_generate": false,
+      "rope_theta": 10000.0,
+      "sep_token_id": null,
+      "suppress_tokens": null,
+      "task_specific_params": null,
+      "temperature": 1.0,
+      "tf_legacy_loss": false,
+      "tie_encoder_decoder": false,
+      "tie_word_embeddings": true,
+      "tokenizer_class": null,
+      "top_k": 50,
+      "top_p": 1.0,
+      "torch_dtype": "float32",
+      "torchscript": false,
+      "typical_p": 1.0,
+      "use_bfloat16": false
+    },
+    "model_type": "qwen2_5_omni_token2wav"
+  },
+  "torch_dtype": "bfloat16",
+  "transformers_version": "4.55.0"
+}
+
+[INFO|2025-09-26 14:20:29] llamafactory.model.model_utils.kv_cache:143 >> KV cache is disabled during training.
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+[INFO|modeling_utils.py:1308] 2025-09-26 14:20:31,031 >> loading weights file model.safetensors from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/model.safetensors.index.json
+[INFO|modeling_utils.py:4363] 2025-09-26 14:20:31,049 >> Detected DeepSpeed ZeRO-3: activating zero.init() for this model
+[2025-09-26 14:20:31,049] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:20:31,049] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:20:31,049] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:20:31,049] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:20:31,049] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:20:31,049] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:20:31,050] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:20:31,050] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[INFO|configuration_utils.py:1098] 2025-09-26 14:20:31,059 >> Generate config GenerationConfig {
+  "use_cache": false
+}
+
+[INFO|configuration_utils.py:1098] 2025-09-26 14:20:31,060 >> Generate config GenerationConfig {
+  "bos_token_id": 151644,
+  "eos_token_id": 151645,
+  "pad_token_id": 151643
+}
+
+[INFO|configuration_utils.py:1098] 2025-09-26 14:20:32,524 >> Generate config GenerationConfig {}
+
+[INFO|modeling_utils.py:2411] 2025-09-26 14:20:32,644 >> Instantiating Qwen2_5OmniToken2WavDiTModel model under default dtype torch.float32.
+[2025-09-26 14:20:33,032] [INFO] [partition_parameters.py:348:__exit__] finished initializing model - num_params = 2447, num_elems = 10.73B
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:08<00:35,  8.76s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:08<00:35,  8.76s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:08<00:35,  8.76s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:08<00:35,  8.75s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:08<00:35,  8.76s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:08<00:35,  8.76s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:08<00:35,  8.75s/it]Loading checkpoint shards:  20%|██        | 1/5 [00:09<00:36,  9.14s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:15<00:23,  7.71s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:15<00:23,  7.71s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:15<00:23,  7.71s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:15<00:23,  7.71s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:15<00:23,  7.71s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:15<00:23,  7.71s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:15<00:23,  7.71s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:15<00:23,  7.77s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:22<00:14,  7.40s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:22<00:14,  7.40s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:22<00:14,  7.40s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:22<00:14,  7.40s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:22<00:14,  7.40s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:22<00:14,  7.40s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:22<00:14,  7.40s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:22<00:14,  7.37s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:29<00:07,  7.16s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:29<00:07,  7.16s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:29<00:07,  7.16s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:29<00:07,  7.16s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:29<00:07,  7.16s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:29<00:07,  7.16s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:29<00:07,  7.16s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:29<00:07,  7.15s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  5.79s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  6.59s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  5.79s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  5.79s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  5.79s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  5.79s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  5.79s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  5.79s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  6.59s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  6.59s/it]
+Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  6.59s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  6.58s/it]
+
+
+Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  6.58s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  6.59s/it]
+
+Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  5.76s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:32<00:00,  6.59s/it]
+[INFO|modeling_utils.py:5606] 2025-09-26 14:21:06,084 >> All model checkpoint weights were used when initializing Qwen2_5OmniForConditionalGeneration.
+
+[INFO|modeling_utils.py:5614] 2025-09-26 14:21:06,084 >> All the weights of Qwen2_5OmniForConditionalGeneration were initialized from the model checkpoint at Qwen/Qwen2.5-Omni-7B.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use Qwen2_5OmniForConditionalGeneration for predictions without further training.
+[INFO|configuration_utils.py:1053] 2025-09-26 14:21:06,406 >> loading configuration file generation_config.json from cache at /mnt/home/zhenwan.nlp/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-7B/snapshots/ae9e1690543ffd5c0221dc27f79834d0294cba00/generation_config.json
+[INFO|configuration_utils.py:1098] 2025-09-26 14:21:06,406 >> Generate config GenerationConfig {}
+
+[INFO|modeling_qwen2_5_omni.py:3740] 2025-09-26 14:21:06,927 >> Speaker ['Ethan', 'Chelsie'] loaded
+[INFO|2025-09-26 14:21:06] llamafactory.model.model_utils.checkpointing:143 >> Gradient checkpointing enabled.
+[INFO|2025-09-26 14:21:06] llamafactory.model.model_utils.attention:143 >> Using torch SDPA for faster training and inference.
+[INFO|2025-09-26 14:21:06] llamafactory.model.adapter:143 >> DeepSpeed ZeRO3 detected, remaining trainable params in float32.
+[INFO|2025-09-26 14:21:06] llamafactory.model.adapter:143 >> Fine-tuning method: Full
+[INFO|2025-09-26 14:21:06] llamafactory.model.model_utils.visual:143 >> Set vision model not trainable: ['visual.patch_embed', 'visual.blocks', 'audio_tower'].
+[INFO|2025-09-26 14:21:06] llamafactory.model.model_utils.visual:143 >> Set multi model projector not trainable: visual.merger.
+[INFO|2025-09-26 14:21:06] llamafactory.model.loader:143 >> trainable params: 7,615,616,512 || all params: 8,931,813,888 || trainable%: 85.2639
+[INFO|trainer.py:757] 2025-09-26 14:21:06,997 >> Using auto half precision backend
+[2025-09-26 14:21:07,480] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed info: version=0.16.9, git-hash=unknown, git-branch=unknown
+[2025-09-26 14:21:07,481] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:21:07,497] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Flops Profiler Enabled: False
+[2025-09-26 14:21:07,499] [INFO] [logging.py:107:log_dist] [Rank 0] Using client Optimizer as basic optimizer
+[2025-09-26 14:21:07,499] [INFO] [logging.py:107:log_dist] [Rank 0] Removing param_group that has no 'params' in the basic Optimizer
+[2025-09-26 14:21:07,520] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Basic Optimizer = AdamW
+[2025-09-26 14:21:07,520] [INFO] [utils.py:59:is_zero_supported_optimizer] Checking ZeRO support for optimizer=AdamW type=<class 'torch.optim.adamw.AdamW'>
+[2025-09-26 14:21:07,520] [INFO] [logging.py:107:log_dist] [Rank 0] Creating fp16 ZeRO stage 3 optimizer, MiCS is enabled False, Hierarchical params gather False
+[2025-09-26 14:21:07,520] [INFO] [logging.py:107:log_dist] [Rank 0] Creating torch.float16 ZeRO stage 3 optimizer
+[2025-09-26 14:21:07,745] [INFO] [utils.py:781:see_memory_usage] Stage 3 initialize beginning
+[2025-09-26 14:21:07,748] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 5.01 GB         CA 2.1 GB         Max_CA 5 GB 
+[2025-09-26 14:21:07,748] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 38.32 GB, percent = 1.9%
+[2025-09-26 14:21:07,751] [INFO] [stage3.py:170:__init__] Reduce bucket size 12845056
+[2025-09-26 14:21:07,751] [INFO] [stage3.py:171:__init__] Prefetch bucket size 11560550
+[2025-09-26 14:21:07,898] [INFO] [utils.py:781:see_memory_usage] DeepSpeedZeRoOffload initialize [begin]
+[2025-09-26 14:21:07,899] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 2.08 GB         CA 2.1 GB         Max_CA 2 GB 
+[2025-09-26 14:21:07,899] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 38.33 GB, percent = 1.9%
+Parameter Offload: Total persistent parameters: 1356288 in 726 params
+[2025-09-26 14:21:08,133] [INFO] [utils.py:781:see_memory_usage] DeepSpeedZeRoOffload initialize [end]
+[2025-09-26 14:21:08,134] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 2.08 GB         CA 2.1 GB         Max_CA 2 GB 
+[2025-09-26 14:21:08,134] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 38.33 GB, percent = 1.9%
+[2025-09-26 14:21:08,289] [INFO] [utils.py:781:see_memory_usage] Before creating fp16 partitions
+[2025-09-26 14:21:08,289] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 2.08 GB         CA 2.1 GB         Max_CA 2 GB 
+[2025-09-26 14:21:08,290] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 38.33 GB, percent = 1.9%
+[2025-09-26 14:21:10,208] [INFO] [utils.py:781:see_memory_usage] After creating fp16 partitions: 2
+[2025-09-26 14:21:10,209] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 2.08 GB         CA 2.15 GB         Max_CA 2 GB 
+[2025-09-26 14:21:10,209] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 38.37 GB, percent = 1.9%
+[2025-09-26 14:21:10,365] [INFO] [utils.py:781:see_memory_usage] Before creating fp32 partitions
+[2025-09-26 14:21:10,366] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 2.08 GB         CA 2.15 GB         Max_CA 2 GB 
+[2025-09-26 14:21:10,366] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 38.37 GB, percent = 1.9%
+[2025-09-26 14:21:10,554] [INFO] [utils.py:781:see_memory_usage] After creating fp32 partitions
+[2025-09-26 14:21:10,555] [INFO] [utils.py:782:see_memory_usage] MA 5.63 GB         Max_MA 7.4 GB         CA 7.47 GB         Max_CA 7 GB 
+[2025-09-26 14:21:10,555] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 38.37 GB, percent = 1.9%
+[2025-09-26 14:21:10,714] [INFO] [utils.py:781:see_memory_usage] Before initializing optimizer states
+[2025-09-26 14:21:10,714] [INFO] [utils.py:782:see_memory_usage] MA 5.63 GB         Max_MA 5.63 GB         CA 7.47 GB         Max_CA 7 GB 
+[2025-09-26 14:21:10,714] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 38.38 GB, percent = 1.9%
+[2025-09-26 14:21:11,168] [INFO] [utils.py:781:see_memory_usage] After initializing optimizer states
+[2025-09-26 14:21:11,168] [INFO] [utils.py:782:see_memory_usage] MA 5.63 GB         Max_MA 9.18 GB         CA 11.02 GB         Max_CA 11 GB 
+[2025-09-26 14:21:11,168] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 38.4 GB, percent = 1.9%
+[2025-09-26 14:21:11,169] [INFO] [stage3.py:534:_setup_for_real_optimizer] optimizer state initialized
+[2025-09-26 14:21:11,445] [INFO] [utils.py:781:see_memory_usage] After initializing ZeRO optimizer
+[2025-09-26 14:21:11,445] [INFO] [utils.py:782:see_memory_usage] MA 7.43 GB         Max_MA 9.46 GB         CA 11.02 GB         Max_CA 11 GB 
+[2025-09-26 14:21:11,445] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 38.52 GB, percent = 1.9%
+[2025-09-26 14:21:11,445] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Final Optimizer = DeepSpeedZeroOptimizer_Stage3
+[2025-09-26 14:21:11,446] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed using configured LR scheduler = None
+[2025-09-26 14:21:11,446] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed LR Scheduler = None
+[2025-09-26 14:21:11,446] [INFO] [logging.py:107:log_dist] [Rank 0] step=0, skipped=0, lr=[0.0, 0.0], mom=[(0.9, 0.999), (0.9, 0.999)]
+[2025-09-26 14:21:11,448] [INFO] [config.py:1003:print] DeepSpeedEngine configuration:
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   activation_checkpointing_config  {
+    "partition_activations": false, 
+    "contiguous_memory_optimization": false, 
+    "cpu_checkpointing": false, 
+    "number_checkpoints": null, 
+    "synchronize_checkpoint_boundary": false, 
+    "profile": false
+}
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   aio_config ................... {'block_size': 1048576, 'queue_depth': 8, 'intra_op_parallelism': 1, 'single_submit': False, 'overlap_events': True, 'use_gds': False}
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   amp_enabled .................. False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   amp_params ................... False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   autotuning_config ............ {
+    "enabled": false, 
+    "start_step": null, 
+    "end_step": null, 
+    "metric_path": null, 
+    "arg_mappings": null, 
+    "metric": "throughput", 
+    "model_info": null, 
+    "results_dir": "autotuning_results", 
+    "exps_dir": "autotuning_exps", 
+    "overwrite": true, 
+    "fast": true, 
+    "start_profile_step": 3, 
+    "end_profile_step": 5, 
+    "tuner_type": "gridsearch", 
+    "tuner_early_stopping": 5, 
+    "tuner_num_trials": 50, 
+    "model_info_path": null, 
+    "mp_size": 1, 
+    "max_train_batch_size": null, 
+    "min_train_batch_size": 1, 
+    "max_train_micro_batch_size_per_gpu": 1.024000e+03, 
+    "min_train_micro_batch_size_per_gpu": 1, 
+    "num_tuning_micro_batch_sizes": 3
+}
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   bfloat16_enabled ............. False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   bfloat16_immediate_grad_update  True
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   checkpoint_parallel_write_pipeline  False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   checkpoint_tag_validation_enabled  True
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   checkpoint_tag_validation_fail  False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   comms_config ................. <deepspeed.comm.config.DeepSpeedCommsConfig object at 0x1551b9f8dc60>
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   communication_data_type ...... None
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   compile_config ............... deepcompile=False free_activation=False offload_activation=False offload_opt_states=False double_buffer=True symmetric_memory=False debug_log=False offload_parameters=False sync_before_reduce=False sync_after_reduce=False sync_before_allgather=False sync_after_allgather=False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   compression_config ........... {'weight_quantization': {'shared_parameters': {'enabled': False, 'quantizer_kernel': False, 'schedule_offset': 0, 'quantize_groups': 1, 'quantize_verbose': False, 'quantization_type': 'symmetric', 'quantize_weight_in_forward': False, 'rounding': 'nearest', 'fp16_mixed_quantize': False, 'quantize_change_ratio': 0.001}, 'different_groups': {}}, 'activation_quantization': {'shared_parameters': {'enabled': False, 'quantization_type': 'symmetric', 'range_calibration': 'dynamic', 'schedule_offset': 1000}, 'different_groups': {}}, 'sparse_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'row_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'head_pruning': {'shared_parameters': {'enabled': False, 'method': 'topk', 'schedule_offset': 1000}, 'different_groups': {}}, 'channel_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'layer_reduction': {'enabled': False}}
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   curriculum_enabled_legacy .... False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   curriculum_params_legacy ..... False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   data_efficiency_config ....... {'enabled': False, 'seed': 1234, 'data_sampling': {'enabled': False, 'num_epochs': 1000, 'num_workers': 0, 'pin_memory': False, 'curriculum_learning': {'enabled': False}, 'dynamic_batching': {'enabled': False, 'lr_scaling_method': 'linear', 'min_batch_size': 1, 'max_batch_size': None, 'sequence_picking_order': 'dataloader', 'verbose': False}}, 'data_routing': {'enabled': False, 'random_ltd': {'enabled': False, 'layer_token_lr_schedule': {'enabled': False}}}}
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   data_efficiency_enabled ...... False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   dataloader_drop_last ......... False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   disable_allgather ............ False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   dump_state ................... False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   dynamic_loss_scale_args ...... {'init_scale': 65536, 'scale_window': 1000, 'delayed_shift': 2, 'consecutive_hysteresis': False, 'min_scale': 1}
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   eigenvalue_enabled ........... False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   eigenvalue_gas_boundary_resolution  1
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   eigenvalue_layer_name ........ bert.encoder.layer
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   eigenvalue_layer_num ......... 0
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   eigenvalue_max_iter .......... 100
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   eigenvalue_stability ......... 1e-06
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   eigenvalue_tol ............... 0.01
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   eigenvalue_verbose ........... False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   elasticity_enabled ........... False
+[2025-09-26 14:21:11,448] [INFO] [config.py:1007:print]   flops_profiler_config ........ {
+    "enabled": false, 
+    "recompute_fwd_factor": 0.0, 
+    "profile_step": 1, 
+    "module_depth": -1, 
+    "top_modules": 1, 
+    "detailed": true, 
+    "output_file": null
+}
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   fp16_auto_cast ............... False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   fp16_enabled ................. True
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   fp16_master_weights_and_gradients  False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   global_rank .................. 0
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   grad_accum_dtype ............. None
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   gradient_accumulation_steps .. 4
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   gradient_clipping ............ 1.0
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   gradient_predivide_factor .... 1.0
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   graph_harvesting ............. False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   hybrid_engine ................ enabled=False max_out_tokens=512 inference_tp_size=1 release_inference_cache=False pin_parameters=True tp_gather_partition_size=8
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   initial_dynamic_scale ........ 65536
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   load_universal_checkpoint .... False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   loss_scale ................... 0
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   memory_breakdown ............. False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   mics_hierarchial_params_gather  False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   mics_shard_size .............. -1
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   monitor_config ............... tensorboard=TensorBoardConfig(enabled=False, output_path='', job_name='DeepSpeedJobName') comet=CometConfig(enabled=False, samples_log_interval=100, project=None, workspace=None, api_key=None, experiment_name=None, experiment_key=None, online=None, mode=None) wandb=WandbConfig(enabled=False, group=None, team=None, project='deepspeed') csv_monitor=CSVConfig(enabled=False, output_path='', job_name='DeepSpeedJobName')
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   nebula_config ................ {
+    "enabled": false, 
+    "persistent_storage_path": null, 
+    "persistent_time_interval": 100, 
+    "num_of_version_in_retention": 2, 
+    "enable_nebula_load": true, 
+    "load_path": null
+}
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   optimizer_legacy_fusion ...... False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   optimizer_name ............... None
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   optimizer_params ............. None
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   pipeline ..................... {'stages': 'auto', 'partition': 'best', 'seed_layers': False, 'activation_checkpoint_interval': 0, 'pipe_partitioned': True, 'grad_partitioned': True}
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   pld_enabled .................. False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   pld_params ................... False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   prescale_gradients ........... False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   scheduler_name ............... None
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   scheduler_params ............. None
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   seq_parallel_communication_data_type  torch.float32
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   sparse_attention ............. None
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   sparse_gradients_enabled ..... False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   steps_per_print .............. inf
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   tensor_parallel_config ....... dtype=torch.float16 autotp_size=0 tp_overlap_comm=False tensor_parallel=TPConfig(tp_size=1, tp_grain_size=1, mpu=None, tp_group=None) injection_policy_tuple=None keep_module_on_host=False replace_with_kernel_inject=False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   timers_config ................ enabled=True synchronized=True
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   train_batch_size ............. 512
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   train_micro_batch_size_per_gpu  16
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   use_data_before_expert_parallel_  False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   use_node_local_storage ....... False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   wall_clock_breakdown ......... False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   weight_quantization_config ... None
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   world_size ................... 8
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   zero_allow_untested_optimizer  True
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   zero_config .................. stage=3 contiguous_gradients=True reduce_scatter=True reduce_bucket_size=12845056 use_multi_rank_bucket_allreduce=True allgather_partitions=True allgather_bucket_size=500000000 overlap_comm=False load_from_fp32_weights=True elastic_checkpoint=False offload_param=None offload_optimizer=None sub_group_size=1000000000 cpu_offload_param=None cpu_offload_use_pin_memory=None cpu_offload=None prefetch_bucket_size=11560550 param_persistence_threshold=35840 model_persistence_threshold=9223372036854775807 max_live_parameters=1000000000 max_reuse_distance=1000000000 gather_16bit_weights_on_model_save=True module_granularity_threshold=0 use_all_reduce_for_fetch_params=False stage3_gather_fp16_weights_on_model_save=False ignore_unused_parameters=True legacy_stage1=False round_robin_gradients=False zero_hpz_partition_size=1 zero_quantized_weights=False zero_quantized_nontrainable_weights=False zero_quantized_gradients=False zeropp_loco_param=None mics_shard_size=-1 mics_hierarchical_params_gather=False memory_efficient_linear=True pipeline_loading_checkpoint=False override_module_apply=True log_trace_cache_warnings=False
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   zero_enabled ................. True
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   zero_force_ds_cpu_optimizer .. True
+[2025-09-26 14:21:11,449] [INFO] [config.py:1007:print]   zero_optimization_stage ...... 3
+[2025-09-26 14:21:11,449] [INFO] [config.py:993:print_user_config]   json = {
+    "train_batch_size": 512, 
+    "train_micro_batch_size_per_gpu": 16, 
+    "gradient_accumulation_steps": 4, 
+    "gradient_clipping": 1.0, 
+    "zero_allow_untested_optimizer": true, 
+    "fp16": {
+        "enabled": true, 
+        "loss_scale": 0, 
+        "loss_scale_window": 1000, 
+        "initial_scale_power": 16, 
+        "hysteresis": 2, 
+        "min_loss_scale": 1
+    }, 
+    "bf16": {
+        "enabled": false
+    }, 
+    "zero_optimization": {
+        "stage": 3, 
+        "overlap_comm": false, 
+        "contiguous_gradients": true, 
+        "sub_group_size": 1.000000e+09, 
+        "reduce_bucket_size": 1.284506e+07, 
+        "stage3_prefetch_bucket_size": 1.156055e+07, 
+        "stage3_param_persistence_threshold": 3.584000e+04, 
+        "stage3_max_live_parameters": 1.000000e+09, 
+        "stage3_max_reuse_distance": 1.000000e+09, 
+        "stage3_gather_16bit_weights_on_model_save": true
+    }, 
+    "steps_per_print": inf
+}
+[INFO|trainer.py:2433] 2025-09-26 14:21:11,452 >> ***** Running training *****
+[INFO|trainer.py:2434] 2025-09-26 14:21:11,452 >>   Num examples = 20,000
+[INFO|trainer.py:2435] 2025-09-26 14:21:11,452 >>   Num Epochs = 5
+[INFO|trainer.py:2436] 2025-09-26 14:21:11,452 >>   Instantaneous batch size per device = 16
+[INFO|trainer.py:2439] 2025-09-26 14:21:11,452 >>   Total train batch size (w. parallel, distributed & accumulation) = 512
+[INFO|trainer.py:2440] 2025-09-26 14:21:11,452 >>   Gradient Accumulation steps = 4
+[INFO|trainer.py:2441] 2025-09-26 14:21:11,452 >>   Total optimization steps = 200
+[INFO|trainer.py:2442] 2025-09-26 14:21:11,455 >>   Number of trainable parameters = 7,615,616,512
+  0%|          | 0/200 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+[WARNING|logging.py:328] 2025-09-26 14:21:19,840 >> `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+[WARNING|logging.py:328] 2025-09-26 14:21:21,203 >> `loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+[2025-09-26 14:21:33,988] [INFO] [loss_scaler.py:190:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 65536, but hysteresis is 2. Reducing hysteresis to 1
+[2025-09-26 14:21:33,989] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+  0%|          | 1/200 [00:22<1:14:44, 22.54s/it]                                                 {'loss': 3.0816, 'grad_norm': 0.0, 'learning_rate': 0.0, 'epoch': 0.03}
+  0%|          | 1/200 [00:22<1:14:44, 22.54s/it][2025-09-26 14:21:39,167] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 65536, reducing to 32768
+[2025-09-26 14:21:39,167] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+  1%|          | 2/200 [00:27<40:40, 12.32s/it]                                                 {'loss': 3.3238, 'grad_norm': 0.0, 'learning_rate': 0.0, 'epoch': 0.05}
+  1%|          | 2/200 [00:27<40:40, 12.32s/it][2025-09-26 14:21:44,380] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 32768, reducing to 16384
+[2025-09-26 14:21:44,380] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+  2%|▏         | 3/200 [00:32<29:48,  9.08s/it]                                               {'loss': 3.1609, 'grad_norm': 0.0, 'learning_rate': 0.0, 'epoch': 0.08}
+  2%|▏         | 3/200 [00:32<29:48,  9.08s/it][2025-09-26 14:21:49,847] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 16384, reducing to 8192
+[2025-09-26 14:21:49,847] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+  2%|▏         | 4/200 [00:38<24:59,  7.65s/it]                                               {'loss': 3.2154, 'grad_norm': 0.0, 'learning_rate': 0.0, 'epoch': 0.1}
+  2%|▏         | 4/200 [00:38<24:59,  7.65s/it]  2%|▎         | 5/200 [00:43<22:27,  6.91s/it]                                               {'loss': 3.1696, 'grad_norm': 66.302135157172, 'learning_rate': 0.0, 'epoch': 0.13}
+  2%|▎         | 5/200 [00:43<22:27,  6.91s/it]  3%|▎         | 6/200 [00:50<21:47,  6.74s/it]                                               {'loss': 3.1247, 'grad_norm': 68.26548635862255, 'learning_rate': 5e-06, 'epoch': 0.15}
+  3%|▎         | 6/200 [00:50<21:47,  6.74s/it]  4%|▎         | 7/200 [00:56<20:51,  6.48s/it]                                               {'loss': 2.3737, 'grad_norm': 46.01297786918212, 'learning_rate': 1e-05, 'epoch': 0.18}
+  4%|▎         | 7/200 [00:56<20:51,  6.48s/it]  4%|▍         | 8/200 [01:01<19:19,  6.04s/it]                                               {'loss': 2.0348, 'grad_norm': 111.26196929846951, 'learning_rate': 1.5e-05, 'epoch': 0.2}
+  4%|▍         | 8/200 [01:01<19:19,  6.04s/it]  4%|▍         | 9/200 [01:06<18:25,  5.79s/it]                                               {'loss': 1.56, 'grad_norm': 23.030069253372094, 'learning_rate': 2e-05, 'epoch': 0.23}
+  4%|▍         | 9/200 [01:06<18:25,  5.79s/it]  5%|▌         | 10/200 [01:11<17:36,  5.56s/it]                                                {'loss': 1.3064, 'grad_norm': 21.227014809716913, 'learning_rate': 2.5e-05, 'epoch': 0.25}
+  5%|▌         | 10/200 [01:11<17:36,  5.56s/it][2025-09-26 14:22:30,701] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 8192, reducing to 4096
+[2025-09-26 14:22:30,702] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+  6%|▌         | 11/200 [01:19<19:24,  6.16s/it]                                                {'loss': 1.2313, 'grad_norm': 21.227014809716913, 'learning_rate': 3e-05, 'epoch': 0.28}
+  6%|▌         | 11/200 [01:19<19:24,  6.16s/it][2025-09-26 14:22:35,989] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 4096, reducing to 2048
+[2025-09-26 14:22:35,989] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+  6%|▌         | 12/200 [01:24<18:28,  5.89s/it]                                                {'loss': 1.2266, 'grad_norm': 21.227014809716913, 'learning_rate': 3e-05, 'epoch': 0.31}
+  6%|▌         | 12/200 [01:24<18:28,  5.89s/it]  6%|▋         | 13/200 [01:31<19:16,  6.19s/it]                                                {'loss': 1.1049, 'grad_norm': 145.3348416625008, 'learning_rate': 3e-05, 'epoch': 0.33}
+  6%|▋         | 13/200 [01:31<19:16,  6.19s/it]  7%|▋         | 14/200 [01:36<18:19,  5.91s/it]                                                {'loss': 1.2234, 'grad_norm': 41.244878211705476, 'learning_rate': 3.5e-05, 'epoch': 0.36}
+  7%|▋         | 14/200 [01:36<18:19,  5.91s/it]  8%|▊         | 15/200 [01:41<17:39,  5.72s/it]                                                {'loss': 1.1309, 'grad_norm': 100.64057109018775, 'learning_rate': 4e-05, 'epoch': 0.38}
+  8%|▊         | 15/200 [01:41<17:39,  5.72s/it]  8%|▊         | 16/200 [01:46<16:50,  5.49s/it]                                                {'loss': 1.0369, 'grad_norm': 22.307396462240103, 'learning_rate': 4.5e-05, 'epoch': 0.41}
+  8%|▊         | 16/200 [01:46<16:50,  5.49s/it]  8%|▊         | 17/200 [01:52<16:26,  5.39s/it]                                                {'loss': 0.958, 'grad_norm': 22.50251176773525, 'learning_rate': 5e-05, 'epoch': 0.43}
+  8%|▊         | 17/200 [01:52<16:26,  5.39s/it]  9%|▉         | 18/200 [01:57<16:04,  5.30s/it]                                                {'loss': 0.8305, 'grad_norm': 26.09018100606409, 'learning_rate': 5.500000000000001e-05, 'epoch': 0.46}
+  9%|▉         | 18/200 [01:57<16:04,  5.30s/it] 10%|▉         | 19/200 [02:02<15:42,  5.21s/it]                                                {'loss': 0.7635, 'grad_norm': 20.136330571493133, 'learning_rate': 6e-05, 'epoch': 0.48}
+ 10%|▉         | 19/200 [02:02<15:42,  5.21s/it] 10%|█         | 20/200 [02:07<15:41,  5.23s/it]                                                {'loss': 0.6344, 'grad_norm': 15.2506150103184, 'learning_rate': 6.500000000000001e-05, 'epoch': 0.51}
+ 10%|█         | 20/200 [02:07<15:41,  5.23s/it] 10%|█         | 21/200 [02:12<15:34,  5.22s/it]                                                {'loss': 0.6191, 'grad_norm': 161.31102300453668, 'learning_rate': 7e-05, 'epoch': 0.54}
+ 10%|█         | 21/200 [02:12<15:34,  5.22s/it] 11%|█         | 22/200 [02:20<17:34,  5.92s/it]                                                {'loss': 0.6159, 'grad_norm': 14.21211143830994, 'learning_rate': 7.500000000000001e-05, 'epoch': 0.56}
+ 11%|█         | 22/200 [02:20<17:34,  5.92s/it] 12%|█▏        | 23/200 [02:26<18:09,  6.15s/it]                                                {'loss': 0.7702, 'grad_norm': 271.7940171506207, 'learning_rate': 8e-05, 'epoch': 0.59}
+ 12%|█▏        | 23/200 [02:26<18:09,  6.15s/it] 12%|█▏        | 24/200 [02:31<16:56,  5.78s/it]                                                {'loss': 0.6956, 'grad_norm': 5.624579901348784, 'learning_rate': 8.5e-05, 'epoch': 0.61}
+ 12%|█▏        | 24/200 [02:31<16:56,  5.78s/it] 12%|█▎        | 25/200 [02:37<16:46,  5.75s/it]                                                {'loss': 0.6489, 'grad_norm': 11.844858898964588, 'learning_rate': 9e-05, 'epoch': 0.64}
+ 12%|█▎        | 25/200 [02:37<16:46,  5.75s/it] 13%|█▎        | 26/200 [02:42<16:12,  5.59s/it]                                                {'loss': 1.7948, 'grad_norm': 35.133066878846314, 'learning_rate': 9.5e-05, 'epoch': 0.66}
+ 13%|█▎        | 26/200 [02:42<16:12,  5.59s/it] 14%|█▎        | 27/200 [02:47<15:45,  5.46s/it]                                                {'loss': 1.4692, 'grad_norm': 113.40763985606992, 'learning_rate': 0.0001, 'epoch': 0.69}
+ 14%|█▎        | 27/200 [02:47<15:45,  5.46s/it][2025-09-26 14:24:04,600] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 2048, reducing to 1024
+[2025-09-26 14:24:04,601] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+ 14%|█▍        | 28/200 [02:53<15:30,  5.41s/it]                                                {'loss': 1.7541, 'grad_norm': 113.40763985606992, 'learning_rate': 9.999238475781957e-05, 'epoch': 0.71}
+ 14%|█▍        | 28/200 [02:53<15:30,  5.41s/it] 14%|█▍        | 29/200 [03:00<17:22,  6.10s/it]                                                {'loss': 1.6746, 'grad_norm': 205.6712915509011, 'learning_rate': 9.999238475781957e-05, 'epoch': 0.74}
+ 14%|█▍        | 29/200 [03:00<17:22,  6.10s/it] 15%|█▌        | 30/200 [03:05<16:26,  5.80s/it]                                                {'loss': 1.4352, 'grad_norm': 14.750722107322604, 'learning_rate': 9.99695413509548e-05, 'epoch': 0.76}
+ 15%|█▌        | 30/200 [03:05<16:26,  5.80s/it] 16%|█▌        | 31/200 [03:11<15:45,  5.60s/it]                                                {'loss': 1.0178, 'grad_norm': 33.754495980226125, 'learning_rate': 9.99314767377287e-05, 'epoch': 0.79}
+ 16%|█▌        | 31/200 [03:11<15:45,  5.60s/it][2025-09-26 14:24:28,039] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 1024, reducing to 512
+[2025-09-26 14:24:28,039] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+ 16%|█▌        | 32/200 [03:16<15:35,  5.57s/it]                                                {'loss': 2.0665, 'grad_norm': 33.754495980226125, 'learning_rate': 9.987820251299122e-05, 'epoch': 0.82}
+ 16%|█▌        | 32/200 [03:16<15:35,  5.57s/it] 16%|█▋        | 33/200 [03:21<15:14,  5.48s/it]                                                {'loss': 2.1229, 'grad_norm': 163.98558242023714, 'learning_rate': 9.987820251299122e-05, 'epoch': 0.84}
+ 16%|█▋        | 33/200 [03:21<15:14,  5.48s/it][2025-09-26 14:24:38,743] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 512, reducing to 256
+[2025-09-26 14:24:38,743] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+ 17%|█▋        | 34/200 [03:27<15:07,  5.47s/it]                                                {'loss': 2.3521, 'grad_norm': 163.98558242023714, 'learning_rate': 9.980973490458728e-05, 'epoch': 0.87}
+ 17%|█▋        | 34/200 [03:27<15:07,  5.47s/it] 18%|█▊        | 35/200 [03:32<14:42,  5.35s/it]                                                {'loss': 2.3119, 'grad_norm': 156.0860387709313, 'learning_rate': 9.980973490458728e-05, 'epoch': 0.89}
+ 18%|█▊        | 35/200 [03:32<14:42,  5.35s/it] 18%|█▊        | 36/200 [03:37<14:13,  5.20s/it]                                                {'loss': 1.0899, 'grad_norm': 50.326436592242956, 'learning_rate': 9.972609476841367e-05, 'epoch': 0.92}
+ 18%|█▊        | 36/200 [03:37<14:13,  5.20s/it] 18%|█▊        | 37/200 [03:44<16:05,  5.92s/it]                                                {'loss': 2.1372, 'grad_norm': 426.01170149556253, 'learning_rate': 9.962730758206611e-05, 'epoch': 0.94}
+ 18%|█▊        | 37/200 [03:44<16:05,  5.92s/it] 19%|█▉        | 38/200 [03:49<15:14,  5.65s/it]                                                {'loss': 1.6019, 'grad_norm': 50.816342133881385, 'learning_rate': 9.951340343707852e-05, 'epoch': 0.97}
+ 19%|█▉        | 38/200 [03:49<15:14,  5.65s/it] 20%|█▉        | 39/200 [03:54<14:35,  5.44s/it]                                                {'loss': 0.8075, 'grad_norm': 12.445603101219579, 'learning_rate': 9.938441702975689e-05, 'epoch': 0.99}
+ 20%|█▉        | 39/200 [03:54<14:35,  5.44s/it] 20%|██        | 40/200 [03:55<11:07,  4.17s/it]                                                {'loss': 0.6731, 'grad_norm': 12.445603101219579, 'learning_rate': 9.924038765061042e-05, 'epoch': 1.0}
+ 20%|██        | 40/200 [03:55<11:07,  4.17s/it]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+ 20%|██        | 41/200 [04:02<12:51,  4.85s/it]                                                {'loss': 0.6445, 'grad_norm': 90.21716824459311, 'learning_rate': 9.908135917238321e-05, 'epoch': 1.03}
+ 20%|██        | 41/200 [04:02<12:51,  4.85s/it] 21%|██        | 42/200 [04:09<14:41,  5.58s/it]                                                {'loss': 0.6002, 'grad_norm': 15.53186304371191, 'learning_rate': 9.890738003669029e-05, 'epoch': 1.05}
+ 21%|██        | 42/200 [04:09<14:41,  5.58s/it] 22%|██▏       | 43/200 [04:15<14:23,  5.50s/it]                                                {'loss': 0.5993, 'grad_norm': 13.950597561731126, 'learning_rate': 9.871850323926177e-05, 'epoch': 1.08}
+ 22%|██▏       | 43/200 [04:15<14:23,  5.50s/it] 22%|██▏       | 44/200 [04:20<14:10,  5.45s/it]                                                {'loss': 0.6338, 'grad_norm': 125.05084861260246, 'learning_rate': 9.851478631379982e-05, 'epoch': 1.1}
+ 22%|██▏       | 44/200 [04:20<14:10,  5.45s/it] 22%|██▎       | 45/200 [04:26<14:17,  5.53s/it]                                                {'loss': 0.5201, 'grad_norm': 13.081010197670526, 'learning_rate': 9.829629131445342e-05, 'epoch': 1.13}
+ 22%|██▎       | 45/200 [04:26<14:17,  5.53s/it] 23%|██▎       | 46/200 [04:33<15:30,  6.04s/it]                                                {'loss': 0.4884, 'grad_norm': 22.83699332086378, 'learning_rate': 9.806308479691595e-05, 'epoch': 1.15}
+ 23%|██▎       | 46/200 [04:33<15:30,  6.04s/it] 24%|██▎       | 47/200 [04:38<14:44,  5.78s/it]                                                {'loss': 0.5509, 'grad_norm': 13.996788906096661, 'learning_rate': 9.781523779815179e-05, 'epoch': 1.18}
+ 24%|██▎       | 47/200 [04:38<14:44,  5.78s/it] 24%|██▍       | 48/200 [04:45<15:46,  6.23s/it]                                                {'loss': 0.5477, 'grad_norm': 270.71564891333543, 'learning_rate': 9.755282581475769e-05, 'epoch': 1.2}
+ 24%|██▍       | 48/200 [04:45<15:46,  6.23s/it] 24%|██▍       | 49/200 [04:51<15:13,  6.05s/it]                                                {'loss': 2.1089, 'grad_norm': 3.888348174822039, 'learning_rate': 9.727592877996585e-05, 'epoch': 1.23}
+ 24%|██▍       | 49/200 [04:51<15:13,  6.05s/it][2025-09-26 14:26:07,089] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 256, reducing to 128
+[2025-09-26 14:26:07,090] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+ 25%|██▌       | 50/200 [04:56<14:35,  5.83s/it]                                                {'loss': 7.3078, 'grad_norm': 3.888348174822039, 'learning_rate': 9.698463103929542e-05, 'epoch': 1.25}
+ 25%|██▌       | 50/200 [04:56<14:35,  5.83s/it][2025-09-26 14:26:12,259] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 128, reducing to 64
+[2025-09-26 14:26:12,260] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+ 26%|██▌       | 51/200 [05:01<13:59,  5.63s/it]                                                {'loss': 7.253, 'grad_norm': 3.888348174822039, 'learning_rate': 9.698463103929542e-05, 'epoch': 1.28}
+ 26%|██▌       | 51/200 [05:01<13:59,  5.63s/it] 26%|██▌       | 52/200 [05:06<13:28,  5.46s/it]                                                {'loss': 5.8238, 'grad_norm': 804.9359109259176, 'learning_rate': 9.698463103929542e-05, 'epoch': 1.31}
+ 26%|██▌       | 52/200 [05:06<13:28,  5.46s/it] 26%|██▋       | 53/200 [05:12<13:12,  5.39s/it]                                                {'loss': 1.3443, 'grad_norm': 25.97361886836089, 'learning_rate': 9.667902132486009e-05, 'epoch': 1.33}
+ 26%|██▋       | 53/200 [05:12<13:12,  5.39s/it] 27%|██▋       | 54/200 [05:17<13:03,  5.37s/it]                                                {'loss': 0.647, 'grad_norm': 27.021846037684533, 'learning_rate': 9.635919272833938e-05, 'epoch': 1.36}
+ 27%|██▋       | 54/200 [05:17<13:03,  5.37s/it] 28%|██▊       | 55/200 [05:23<13:09,  5.44s/it]                                                {'loss': 0.8405, 'grad_norm': 36.38164719791722, 'learning_rate': 9.602524267262203e-05, 'epoch': 1.38}
+ 28%|██▊       | 55/200 [05:23<13:09,  5.44s/it] 28%|██▊       | 56/200 [05:27<12:38,  5.27s/it]                                                {'loss': 0.5203, 'grad_norm': 4.4057427281303365, 'learning_rate': 9.567727288213005e-05, 'epoch': 1.41}
+ 28%|██▊       | 56/200 [05:27<12:38,  5.27s/it] 28%|██▊       | 57/200 [05:32<12:20,  5.18s/it]                                                {'loss': 0.527, 'grad_norm': 3.4697088438919708, 'learning_rate': 9.53153893518325e-05, 'epoch': 1.43}
+ 28%|██▊       | 57/200 [05:32<12:20,  5.18s/it] 29%|██▉       | 58/200 [05:38<12:33,  5.31s/it]                                                {'loss': 0.4829, 'grad_norm': 8.236783962144663, 'learning_rate': 9.493970231495835e-05, 'epoch': 1.46}
+ 29%|██▉       | 58/200 [05:38<12:33,  5.31s/it] 30%|██▉       | 59/200 [05:43<12:32,  5.34s/it]                                                {'loss': 0.4695, 'grad_norm': 3.322551248962554, 'learning_rate': 9.45503262094184e-05, 'epoch': 1.48}
+ 30%|██▉       | 59/200 [05:43<12:32,  5.34s/it] 30%|███       | 60/200 [05:49<12:23,  5.31s/it]                                                {'loss': 0.4759, 'grad_norm': 3.99382553074716, 'learning_rate': 9.414737964294636e-05, 'epoch': 1.51}
+ 30%|███       | 60/200 [05:49<12:23,  5.31s/it] 30%|███       | 61/200 [05:54<12:10,  5.26s/it]                                                {'loss': 0.4857, 'grad_norm': 9.756180953332885, 'learning_rate': 9.373098535696979e-05, 'epoch': 1.54}
+ 30%|███       | 61/200 [05:54<12:10,  5.26s/it] 31%|███       | 62/200 [05:59<12:02,  5.24s/it]                                                {'loss': 0.4642, 'grad_norm': 3.4609587589225783, 'learning_rate': 9.330127018922194e-05, 'epoch': 1.56}
+ 31%|███       | 62/200 [05:59<12:02,  5.24s/it] 32%|███▏      | 63/200 [06:04<11:54,  5.22s/it]                                                {'loss': 0.4522, 'grad_norm': 2.1698065363341734, 'learning_rate': 9.285836503510562e-05, 'epoch': 1.59}
+ 32%|███▏      | 63/200 [06:04<11:54,  5.22s/it] 32%|███▏      | 64/200 [06:09<11:44,  5.18s/it]                                                {'loss': 0.4485, 'grad_norm': 2.8767924872326334, 'learning_rate': 9.24024048078213e-05, 'epoch': 1.61}
+ 32%|███▏      | 64/200 [06:09<11:44,  5.18s/it] 32%|███▎      | 65/200 [06:14<11:34,  5.14s/it]                                                {'loss': 0.4606, 'grad_norm': 5.671533590957345, 'learning_rate': 9.193352839727121e-05, 'epoch': 1.64}
+ 32%|███▎      | 65/200 [06:14<11:34,  5.14s/it] 33%|███▎      | 66/200 [06:19<11:28,  5.14s/it]                                                {'loss': 0.4423, 'grad_norm': 3.8449031115885357, 'learning_rate': 9.145187862775209e-05, 'epoch': 1.66}
+ 33%|███▎      | 66/200 [06:19<11:28,  5.14s/it] 34%|███▎      | 67/200 [06:25<11:22,  5.13s/it]                                                {'loss': 0.4915, 'grad_norm': 1.8781754407105762, 'learning_rate': 9.09576022144496e-05, 'epoch': 1.69}
+ 34%|███▎      | 67/200 [06:25<11:22,  5.13s/it] 34%|███▍      | 68/200 [06:29<11:03,  5.03s/it]                                                {'loss': 0.4709, 'grad_norm': 5.504909477221113, 'learning_rate': 9.045084971874738e-05, 'epoch': 1.71}
+ 34%|███▍      | 68/200 [06:29<11:03,  5.03s/it] 34%|███▍      | 69/200 [06:35<11:04,  5.07s/it]                                                {'loss': 0.4412, 'grad_norm': 3.246960532717382, 'learning_rate': 8.993177550236464e-05, 'epoch': 1.74}
+ 34%|███▍      | 69/200 [06:35<11:04,  5.07s/it] 35%|███▌      | 70/200 [06:40<11:10,  5.15s/it]                                                {'loss': 0.4492, 'grad_norm': 4.665012043549112, 'learning_rate': 8.940053768033609e-05, 'epoch': 1.76}
+ 35%|███▌      | 70/200 [06:40<11:10,  5.15s/it] 36%|███▌      | 71/200 [06:45<10:59,  5.12s/it]                                                {'loss': 0.4844, 'grad_norm': 2.6561968352203316, 'learning_rate': 8.885729807284856e-05, 'epoch': 1.79}
+ 36%|███▌      | 71/200 [06:45<10:59,  5.12s/it] 36%|███▌      | 72/200 [06:50<10:46,  5.05s/it]                                                {'loss': 0.4134, 'grad_norm': 5.778998193787772, 'learning_rate': 8.83022221559489e-05, 'epoch': 1.82}
+ 36%|███▌      | 72/200 [06:50<10:46,  5.05s/it] 36%|███▋      | 73/200 [06:55<10:49,  5.11s/it]                                                {'loss': 0.4984, 'grad_norm': 5.740169481734848, 'learning_rate': 8.773547901113862e-05, 'epoch': 1.84}
+ 36%|███▋      | 73/200 [06:55<10:49,  5.11s/it] 37%|███▋      | 74/200 [07:00<10:47,  5.14s/it]                                                {'loss': 0.4156, 'grad_norm': 2.1840079193123505, 'learning_rate': 8.715724127386972e-05, 'epoch': 1.87}
+ 37%|███▋      | 74/200 [07:00<10:47,  5.14s/it] 38%|███▊      | 75/200 [07:08<12:27,  5.98s/it]                                                {'loss': 0.4681, 'grad_norm': 7.903337443590388, 'learning_rate': 8.656768508095853e-05, 'epoch': 1.89}
+ 38%|███▊      | 75/200 [07:08<12:27,  5.98s/it] 38%|███▊      | 76/200 [07:13<11:43,  5.67s/it]                                                {'loss': 0.5283, 'grad_norm': 11.490263819154947, 'learning_rate': 8.596699001693255e-05, 'epoch': 1.92}
+ 38%|███▊      | 76/200 [07:13<11:43,  5.67s/it] 38%|███▊      | 77/200 [07:18<11:14,  5.49s/it]                                                {'loss': 0.6234, 'grad_norm': 234.2411825306448, 'learning_rate': 8.535533905932738e-05, 'epoch': 1.94}
+ 38%|███▊      | 77/200 [07:18<11:14,  5.49s/it] 39%|███▉      | 78/200 [07:24<11:09,  5.49s/it]                                                {'loss': 0.5141, 'grad_norm': 111.92857038286371, 'learning_rate': 8.473291852294987e-05, 'epoch': 1.97}
+ 39%|███▉      | 78/200 [07:24<11:09,  5.49s/it] 40%|███▉      | 79/200 [07:29<11:02,  5.48s/it]                                                {'loss': 0.4845, 'grad_norm': 8.20134483765391, 'learning_rate': 8.409991800312493e-05, 'epoch': 1.99}
+ 40%|███▉      | 79/200 [07:29<11:02,  5.48s/it] 40%|████      | 80/200 [07:30<08:25,  4.21s/it]                                                {'loss': 0.4338, 'grad_norm': 8.20134483765391, 'learning_rate': 8.345653031794292e-05, 'epoch': 2.0}
+ 40%|████      | 80/200 [07:30<08:25,  4.21s/it]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+ 40%|████      | 81/200 [07:37<09:37,  4.85s/it]                                                {'loss': 0.3673, 'grad_norm': 82.23635480713703, 'learning_rate': 8.280295144952536e-05, 'epoch': 2.03}
+ 40%|████      | 81/200 [07:37<09:37,  4.85s/it] 41%|████      | 82/200 [07:44<11:09,  5.68s/it]                                                {'loss': 0.4321, 'grad_norm': 9.489355025669985, 'learning_rate': 8.213938048432697e-05, 'epoch': 2.05}
+ 41%|████      | 82/200 [07:44<11:09,  5.68s/it] 42%|████▏     | 83/200 [07:50<10:53,  5.59s/it]                                                {'loss': 0.389, 'grad_norm': 4.035122722792357, 'learning_rate': 8.146601955249188e-05, 'epoch': 2.08}
+ 42%|████▏     | 83/200 [07:50<10:53,  5.59s/it] 42%|████▏     | 84/200 [07:55<10:29,  5.43s/it]                                                {'loss': 0.3247, 'grad_norm': 2.770250262417223, 'learning_rate': 8.07830737662829e-05, 'epoch': 2.1}
+ 42%|████▏     | 84/200 [07:55<10:29,  5.43s/it] 42%|████▎     | 85/200 [08:00<10:14,  5.34s/it]                                                {'loss': 0.3338, 'grad_norm': 2.0422476316650133, 'learning_rate': 8.009075115760243e-05, 'epoch': 2.13}
+ 42%|████▎     | 85/200 [08:00<10:14,  5.34s/it] 43%|████▎     | 86/200 [08:06<10:27,  5.51s/it]                                                {'loss': 0.3252, 'grad_norm': 2.011825671009624, 'learning_rate': 7.938926261462366e-05, 'epoch': 2.15}
+ 43%|████▎     | 86/200 [08:06<10:27,  5.51s/it] 44%|████▎     | 87/200 [08:11<10:16,  5.45s/it]                                                {'loss': 0.3401, 'grad_norm': 1.3411203056349172, 'learning_rate': 7.86788218175523e-05, 'epoch': 2.18}
+ 44%|████▎     | 87/200 [08:11<10:16,  5.45s/it] 44%|████▍     | 88/200 [08:16<09:57,  5.33s/it]                                                {'loss': 0.3517, 'grad_norm': 3.565547590699406, 'learning_rate': 7.795964517353735e-05, 'epoch': 2.2}
+ 44%|████▍     | 88/200 [08:16<09:57,  5.33s/it] 44%|████▍     | 89/200 [08:21<09:47,  5.29s/it]                                                {'loss': 0.2862, 'grad_norm': 1.9050198508793637, 'learning_rate': 7.723195175075136e-05, 'epoch': 2.23}
+ 44%|████▍     | 89/200 [08:21<09:47,  5.29s/it] 45%|████▌     | 90/200 [08:27<09:41,  5.29s/it]                                                {'loss': 0.3496, 'grad_norm': 4.615058264268646, 'learning_rate': 7.649596321166024e-05, 'epoch': 2.25}
+ 45%|████▌     | 90/200 [08:27<09:41,  5.29s/it] 46%|████▌     | 91/200 [08:32<09:35,  5.28s/it]                                                {'loss': 0.3093, 'grad_norm': 1.972316126498195, 'learning_rate': 7.575190374550272e-05, 'epoch': 2.28}
+ 46%|████▌     | 91/200 [08:32<09:35,  5.28s/it] 46%|████▌     | 92/200 [08:40<10:55,  6.07s/it]                                                {'loss': 0.2818, 'grad_norm': 2.7884220509864512, 'learning_rate': 7.500000000000001e-05, 'epoch': 2.31}
+ 46%|████▌     | 92/200 [08:40<10:55,  6.07s/it] 46%|████▋     | 93/200 [08:45<10:18,  5.78s/it]                                                {'loss': 0.2849, 'grad_norm': 1.3306741087905636, 'learning_rate': 7.424048101231686e-05, 'epoch': 2.33}
+ 46%|████▋     | 93/200 [08:45<10:18,  5.78s/it] 47%|████▋     | 94/200 [08:50<09:53,  5.60s/it]                                                {'loss': 0.304, 'grad_norm': 3.599458006014305, 'learning_rate': 7.347357813929454e-05, 'epoch': 2.36}
+ 47%|████▋     | 94/200 [08:50<09:53,  5.60s/it] 48%|████▊     | 95/200 [08:55<09:37,  5.50s/it]                                                {'loss': 0.3327, 'grad_norm': 2.518610123012641, 'learning_rate': 7.269952498697734e-05, 'epoch': 2.38}
+ 48%|████▊     | 95/200 [08:55<09:37,  5.50s/it] 48%|████▊     | 96/200 [09:01<09:40,  5.58s/it]                                                {'loss': 0.2965, 'grad_norm': 6.309002283028995, 'learning_rate': 7.191855733945387e-05, 'epoch': 2.41}
+ 48%|████▊     | 96/200 [09:01<09:40,  5.58s/it] 48%|████▊     | 97/200 [09:06<09:12,  5.36s/it]                                                {'loss': 0.3075, 'grad_norm': 5.736868020558211, 'learning_rate': 7.113091308703498e-05, 'epoch': 2.43}
+ 48%|████▊     | 97/200 [09:06<09:12,  5.36s/it] 49%|████▉     | 98/200 [09:11<09:03,  5.33s/it]                                                {'loss': 0.3214, 'grad_norm': 1.8740044737035126, 'learning_rate': 7.033683215379002e-05, 'epoch': 2.46}
+ 49%|████▉     | 98/200 [09:11<09:03,  5.33s/it] 50%|████▉     | 99/200 [09:17<08:58,  5.34s/it]                                                {'loss': 0.3288, 'grad_norm': 2.3484433582154187, 'learning_rate': 6.953655642446368e-05, 'epoch': 2.48}
+ 50%|████▉     | 99/200 [09:17<08:58,  5.34s/it] 50%|█████     | 100/200 [09:22<08:49,  5.29s/it]                                                 {'loss': 0.3243, 'grad_norm': 1.8307590757446222, 'learning_rate': 6.873032967079561e-05, 'epoch': 2.51}
+ 50%|█████     | 100/200 [09:22<08:49,  5.29s/it] 50%|█████     | 101/200 [09:27<08:43,  5.28s/it]                                                 {'loss': 0.3036, 'grad_norm': 3.6152404295781446, 'learning_rate': 6.7918397477265e-05, 'epoch': 2.54}
+ 50%|█████     | 101/200 [09:27<08:43,  5.28s/it] 51%|█████     | 102/200 [09:32<08:26,  5.17s/it]                                                 {'loss': 0.3308, 'grad_norm': 3.6485353372220346, 'learning_rate': 6.710100716628344e-05, 'epoch': 2.56}
+ 51%|█████     | 102/200 [09:32<08:26,  5.17s/it] 52%|█████▏    | 103/200 [09:39<09:24,  5.82s/it]                                                 {'loss': 0.324, 'grad_norm': 2.7867010239143526, 'learning_rate': 6.627840772285784e-05, 'epoch': 2.59}
+ 52%|█████▏    | 103/200 [09:39<09:24,  5.82s/it] 52%|█████▏    | 104/200 [09:45<09:06,  5.69s/it]                                                 {'loss': 0.2982, 'grad_norm': 2.375549351992005, 'learning_rate': 6.545084971874738e-05, 'epoch': 2.61}
+ 52%|█████▏    | 104/200 [09:45<09:06,  5.69s/it] 52%|█████▎    | 105/200 [09:50<08:51,  5.59s/it]                                                 {'loss': 0.3369, 'grad_norm': 3.368956401346623, 'learning_rate': 6.461858523613684e-05, 'epoch': 2.64}
+ 52%|█████▎    | 105/200 [09:50<08:51,  5.59s/it] 53%|█████▎    | 106/200 [09:56<08:43,  5.57s/it]                                                 {'loss': 0.3324, 'grad_norm': 2.4209057786940704, 'learning_rate': 6.378186779084995e-05, 'epoch': 2.66}
+ 53%|█████▎    | 106/200 [09:56<08:43,  5.57s/it] 54%|█████▎    | 107/200 [10:01<08:22,  5.40s/it]                                                 {'loss': 0.2919, 'grad_norm': 1.7590809226630562, 'learning_rate': 6.294095225512603e-05, 'epoch': 2.69}
+ 54%|█████▎    | 107/200 [10:01<08:22,  5.40s/it] 54%|█████▍    | 108/200 [10:06<08:14,  5.38s/it]                                                 {'loss': 0.2895, 'grad_norm': 1.3893220443303815, 'learning_rate': 6.209609477998338e-05, 'epoch': 2.71}
+ 54%|█████▍    | 108/200 [10:06<08:14,  5.38s/it] 55%|█████▍    | 109/200 [10:11<08:06,  5.34s/it]                                                 {'loss': 0.2807, 'grad_norm': 3.034429652467257, 'learning_rate': 6.124755271719325e-05, 'epoch': 2.74}
+ 55%|█████▍    | 109/200 [10:11<08:06,  5.34s/it] 55%|█████▌    | 110/200 [10:17<08:02,  5.36s/it]                                                 {'loss': 0.3277, 'grad_norm': 1.4021089324338183, 'learning_rate': 6.0395584540887963e-05, 'epoch': 2.76}
+ 55%|█████▌    | 110/200 [10:17<08:02,  5.36s/it] 56%|█████▌    | 111/200 [10:22<07:44,  5.22s/it]                                                 {'loss': 0.3322, 'grad_norm': 2.3958251255675482, 'learning_rate': 5.9540449768827246e-05, 'epoch': 2.79}
+ 56%|█████▌    | 111/200 [10:22<07:44,  5.22s/it] 56%|█████▌    | 112/200 [10:26<07:33,  5.15s/it]                                                 {'loss': 0.3361, 'grad_norm': 2.293692129803949, 'learning_rate': 5.868240888334653e-05, 'epoch': 2.82}
+ 56%|█████▌    | 112/200 [10:26<07:33,  5.15s/it] 56%|█████▋    | 113/200 [10:32<07:27,  5.14s/it]                                                 {'loss': 0.3011, 'grad_norm': 1.2581754100159348, 'learning_rate': 5.782172325201155e-05, 'epoch': 2.84}
+ 56%|█████▋    | 113/200 [10:32<07:27,  5.14s/it] 57%|█████▋    | 114/200 [10:37<07:28,  5.22s/it]                                                 {'loss': 0.3138, 'grad_norm': 1.438046034041427, 'learning_rate': 5.695865504800327e-05, 'epoch': 2.87}
+ 57%|█████▋    | 114/200 [10:37<07:28,  5.22s/it] 57%|█████▊    | 115/200 [10:42<07:29,  5.29s/it]                                                 {'loss': 0.3065, 'grad_norm': 2.1844827356492753, 'learning_rate': 5.6093467170257374e-05, 'epoch': 2.89}
+ 57%|█████▊    | 115/200 [10:42<07:29,  5.29s/it] 58%|█████▊    | 116/200 [10:50<08:29,  6.07s/it]                                                 {'loss': 0.3095, 'grad_norm': 1.0411955123033683, 'learning_rate': 5.522642316338268e-05, 'epoch': 2.92}
+ 58%|█████▊    | 116/200 [10:50<08:29,  6.07s/it] 58%|█████▊    | 117/200 [10:56<08:02,  5.82s/it]                                                 {'loss': 0.3071, 'grad_norm': 2.1730513370410565, 'learning_rate': 5.435778713738292e-05, 'epoch': 2.94}
+ 58%|█████▊    | 117/200 [10:56<08:02,  5.82s/it] 59%|█████▉    | 118/200 [11:01<07:41,  5.63s/it]                                                 {'loss': 0.3239, 'grad_norm': 1.6441023836877848, 'learning_rate': 5.348782368720626e-05, 'epoch': 2.97}
+ 59%|█████▉    | 118/200 [11:01<07:41,  5.63s/it] 60%|█████▉    | 119/200 [11:06<07:33,  5.60s/it]                                                 {'loss': 0.325, 'grad_norm': 1.8033813078214425, 'learning_rate': 5.26167978121472e-05, 'epoch': 2.99}
+ 60%|█████▉    | 119/200 [11:06<07:33,  5.60s/it] 60%|██████    | 120/200 [11:08<05:43,  4.29s/it]                                                 {'loss': 0.2571, 'grad_norm': 1.8033813078214425, 'learning_rate': 5.174497483512506e-05, 'epoch': 3.0}
+ 60%|██████    | 120/200 [11:08<05:43,  4.29s/it]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+ 60%|██████    | 121/200 [11:14<06:26,  4.89s/it]                                                 {'loss': 0.1816, 'grad_norm': 4.17568700483101, 'learning_rate': 5.0872620321864185e-05, 'epoch': 3.03}
+ 60%|██████    | 121/200 [11:14<06:26,  4.89s/it] 61%|██████    | 122/200 [11:19<06:22,  4.90s/it]                                                 {'loss': 0.1613, 'grad_norm': 1.9755987281871736, 'learning_rate': 5e-05, 'epoch': 3.05}
+ 61%|██████    | 122/200 [11:19<06:22,  4.90s/it] 62%|██████▏   | 123/200 [11:24<06:35,  5.14s/it]                                                 {'loss': 0.1721, 'grad_norm': 1.0762234920207678, 'learning_rate': 4.912737967813583e-05, 'epoch': 3.08}
+ 62%|██████▏   | 123/200 [11:24<06:35,  5.14s/it] 62%|██████▏   | 124/200 [11:29<06:26,  5.09s/it]                                                 {'loss': 0.1701, 'grad_norm': 0.9936083257552426, 'learning_rate': 4.825502516487497e-05, 'epoch': 3.1}
+ 62%|██████▏   | 124/200 [11:29<06:26,  5.09s/it] 62%|██████▎   | 125/200 [11:35<06:26,  5.16s/it]                                                 {'loss': 0.1752, 'grad_norm': 1.5606427424531113, 'learning_rate': 4.738320218785281e-05, 'epoch': 3.13}
+ 62%|██████▎   | 125/200 [11:35<06:26,  5.16s/it] 63%|██████▎   | 126/200 [11:40<06:20,  5.14s/it]                                                 {'loss': 0.1594, 'grad_norm': 3.0407351907869096, 'learning_rate': 4.6512176312793736e-05, 'epoch': 3.15}
+ 63%|██████▎   | 126/200 [11:40<06:20,  5.14s/it] 64%|██████▎   | 127/200 [11:47<07:04,  5.81s/it]                                                 {'loss': 0.1476, 'grad_norm': 2.0545690682912827, 'learning_rate': 4.564221286261709e-05, 'epoch': 3.18}
+ 64%|██████▎   | 127/200 [11:47<07:04,  5.81s/it] 64%|██████▍   | 128/200 [11:53<06:52,  5.72s/it]                                                 {'loss': 0.147, 'grad_norm': 2.4881124596330566, 'learning_rate': 4.477357683661734e-05, 'epoch': 3.2}
+ 64%|██████▍   | 128/200 [11:53<06:52,  5.72s/it] 64%|██████▍   | 129/200 [11:58<06:37,  5.60s/it]                                                 {'loss': 0.1528, 'grad_norm': 1.684046493457786, 'learning_rate': 4.390653282974264e-05, 'epoch': 3.23}
+ 64%|██████▍   | 129/200 [11:58<06:37,  5.60s/it] 65%|██████▌   | 130/200 [12:03<06:22,  5.46s/it]                                                 {'loss': 0.1427, 'grad_norm': 1.671948534064588, 'learning_rate': 4.3041344951996746e-05, 'epoch': 3.25}
+ 65%|██████▌   | 130/200 [12:03<06:22,  5.46s/it] 66%|██████▌   | 131/200 [12:09<06:15,  5.45s/it]                                                 {'loss': 0.1358, 'grad_norm': 2.7606272252354658, 'learning_rate': 4.2178276747988446e-05, 'epoch': 3.28}
+ 66%|██████▌   | 131/200 [12:09<06:15,  5.45s/it] 66%|██████▌   | 132/200 [12:14<06:07,  5.41s/it]                                                 {'loss': 0.141, 'grad_norm': 1.5007521478553538, 'learning_rate': 4.131759111665349e-05, 'epoch': 3.31}
+ 66%|██████▌   | 132/200 [12:14<06:07,  5.41s/it] 66%|██████▋   | 133/200 [12:19<06:00,  5.38s/it]                                                 {'loss': 0.1622, 'grad_norm': 2.8338239453434295, 'learning_rate': 4.045955023117276e-05, 'epoch': 3.33}
+ 66%|██████▋   | 133/200 [12:19<06:00,  5.38s/it] 67%|██████▋   | 134/200 [12:25<05:53,  5.36s/it]                                                 {'loss': 0.137, 'grad_norm': 0.9425920080607288, 'learning_rate': 3.960441545911204e-05, 'epoch': 3.36}
+ 67%|██████▋   | 134/200 [12:25<05:53,  5.36s/it] 68%|██████▊   | 135/200 [12:29<05:38,  5.21s/it]                                                 {'loss': 0.1585, 'grad_norm': 4.904726204888639, 'learning_rate': 3.875244728280676e-05, 'epoch': 3.38}
+ 68%|██████▊   | 135/200 [12:29<05:38,  5.21s/it] 68%|██████▊   | 136/200 [12:35<05:32,  5.20s/it]                                                 {'loss': 0.1693, 'grad_norm': 2.2517446144772277, 'learning_rate': 3.790390522001662e-05, 'epoch': 3.41}
+ 68%|██████▊   | 136/200 [12:35<05:32,  5.20s/it] 68%|██████▊   | 137/200 [12:41<05:59,  5.71s/it]                                                 {'loss': 0.1701, 'grad_norm': 4.967354365522403, 'learning_rate': 3.705904774487396e-05, 'epoch': 3.43}
+ 68%|██████▊   | 137/200 [12:41<05:59,  5.71s/it] 69%|██████▉   | 138/200 [12:48<06:16,  6.07s/it]                                                 {'loss': 0.1768, 'grad_norm': 6.0921750507171, 'learning_rate': 3.6218132209150045e-05, 'epoch': 3.46}
+ 69%|██████▉   | 138/200 [12:48<06:16,  6.07s/it] 70%|██████▉   | 139/200 [12:53<05:47,  5.69s/it]                                                 {'loss': 0.1553, 'grad_norm': 3.5987229570335746, 'learning_rate': 3.5381414763863166e-05, 'epoch': 3.48}
+ 70%|██████▉   | 139/200 [12:53<05:47,  5.69s/it] 70%|███████   | 140/200 [12:59<05:35,  5.59s/it]                                                 {'loss': 0.1549, 'grad_norm': 3.4743487896124483, 'learning_rate': 3.4549150281252636e-05, 'epoch': 3.51}
+ 70%|███████   | 140/200 [12:59<05:35,  5.59s/it] 70%|███████   | 141/200 [13:04<05:23,  5.48s/it]                                                 {'loss': 0.1581, 'grad_norm': 4.654263122697303, 'learning_rate': 3.372159227714218e-05, 'epoch': 3.54}
+ 70%|███████   | 141/200 [13:04<05:23,  5.48s/it] 71%|███████   | 142/200 [13:09<05:10,  5.35s/it]                                                 {'loss': 0.1597, 'grad_norm': 3.660533305971724, 'learning_rate': 3.289899283371657e-05, 'epoch': 3.56}
+ 71%|███████   | 142/200 [13:09<05:10,  5.35s/it] 72%|███████▏  | 143/200 [13:14<05:02,  5.30s/it]                                                 {'loss': 0.1547, 'grad_norm': 1.9891506134765642, 'learning_rate': 3.2081602522734986e-05, 'epoch': 3.59}
+ 72%|███████▏  | 143/200 [13:14<05:02,  5.30s/it] 72%|███████▏  | 144/200 [13:19<04:56,  5.29s/it]                                                 {'loss': 0.1502, 'grad_norm': 2.8997404319709106, 'learning_rate': 3.12696703292044e-05, 'epoch': 3.61}
+ 72%|███████▏  | 144/200 [13:19<04:56,  5.29s/it] 72%|███████▎  | 145/200 [13:25<04:49,  5.27s/it]                                                 {'loss': 0.1231, 'grad_norm': 1.0166993757705967, 'learning_rate': 3.046344357553632e-05, 'epoch': 3.64}
+ 72%|███████▎  | 145/200 [13:25<04:49,  5.27s/it] 73%|███████▎  | 146/200 [13:30<04:45,  5.29s/it]                                                 {'loss': 0.1284, 'grad_norm': 1.1660725687059532, 'learning_rate': 2.9663167846209998e-05, 'epoch': 3.66}
+ 73%|███████▎  | 146/200 [13:30<04:45,  5.29s/it] 74%|███████▎  | 147/200 [13:35<04:43,  5.35s/it]                                                 {'loss': 0.1289, 'grad_norm': 1.6526925970876456, 'learning_rate': 2.886908691296504e-05, 'epoch': 3.69}
+ 74%|███████▎  | 147/200 [13:35<04:43,  5.35s/it] 74%|███████▍  | 148/200 [13:41<04:44,  5.48s/it]                                                 {'loss': 0.1368, 'grad_norm': 1.6404768845264217, 'learning_rate': 2.8081442660546125e-05, 'epoch': 3.71}
+ 74%|███████▍  | 148/200 [13:41<04:44,  5.48s/it] 74%|███████▍  | 149/200 [13:47<04:41,  5.52s/it]                                                 {'loss': 0.1474, 'grad_norm': 3.8097966363318965, 'learning_rate': 2.7300475013022663e-05, 'epoch': 3.74}
+ 74%|███████▍  | 149/200 [13:47<04:41,  5.52s/it] 75%|███████▌  | 150/200 [13:52<04:29,  5.39s/it]                                                 {'loss': 0.1616, 'grad_norm': 3.3588107344726703, 'learning_rate': 2.6526421860705473e-05, 'epoch': 3.76}
+ 75%|███████▌  | 150/200 [13:52<04:29,  5.39s/it] 76%|███████▌  | 151/200 [13:57<04:17,  5.25s/it]                                                 {'loss': 0.1497, 'grad_norm': 3.37659663979515, 'learning_rate': 2.575951898768315e-05, 'epoch': 3.79}
+ 76%|███████▌  | 151/200 [13:57<04:17,  5.25s/it] 76%|███████▌  | 152/200 [14:02<04:14,  5.30s/it]                                                 {'loss': 0.1513, 'grad_norm': 0.9531417478591042, 'learning_rate': 2.500000000000001e-05, 'epoch': 3.82}
+ 76%|███████▌  | 152/200 [14:02<04:14,  5.30s/it] 76%|███████▋  | 153/200 [14:07<04:03,  5.19s/it]                                                 {'loss': 0.1581, 'grad_norm': 2.3293039744696395, 'learning_rate': 2.4248096254497288e-05, 'epoch': 3.84}
+ 76%|███████▋  | 153/200 [14:07<04:03,  5.19s/it] 77%|███████▋  | 154/200 [14:12<03:55,  5.12s/it]                                                 {'loss': 0.1553, 'grad_norm': 2.154284704599731, 'learning_rate': 2.350403678833976e-05, 'epoch': 3.87}
+ 77%|███████▋  | 154/200 [14:12<03:55,  5.12s/it] 78%|███████▊  | 155/200 [14:17<03:51,  5.15s/it]                                                 {'loss': 0.1296, 'grad_norm': 0.8784698204919466, 'learning_rate': 2.2768048249248648e-05, 'epoch': 3.89}
+ 78%|███████▊  | 155/200 [14:17<03:51,  5.15s/it] 78%|███████▊  | 156/200 [14:25<04:15,  5.81s/it]                                                 {'loss': 0.1295, 'grad_norm': 2.7820827359375246, 'learning_rate': 2.2040354826462668e-05, 'epoch': 3.92}
+ 78%|███████▊  | 156/200 [14:25<04:15,  5.81s/it] 78%|███████▊  | 157/200 [14:30<04:02,  5.64s/it]                                                 {'loss': 0.1397, 'grad_norm': 2.0344591742038602, 'learning_rate': 2.132117818244771e-05, 'epoch': 3.94}
+ 78%|███████▊  | 157/200 [14:30<04:02,  5.64s/it] 79%|███████▉  | 158/200 [14:35<03:51,  5.52s/it]                                                 {'loss': 0.1272, 'grad_norm': 1.2899087616905447, 'learning_rate': 2.061073738537635e-05, 'epoch': 3.97}
+ 79%|███████▉  | 158/200 [14:35<03:51,  5.52s/it] 80%|███████▉  | 159/200 [14:40<03:40,  5.38s/it]                                                 {'loss': 0.1493, 'grad_norm': 2.1757077663434887, 'learning_rate': 1.9909248842397584e-05, 'epoch': 3.99}
+ 80%|███████▉  | 159/200 [14:40<03:40,  5.38s/it] 80%|████████  | 160/200 [14:41<02:46,  4.15s/it]                                                 {'loss': 0.0928, 'grad_norm': 6.193365219196584, 'learning_rate': 1.9216926233717085e-05, 'epoch': 4.0}
+ 80%|████████  | 160/200 [14:41<02:46,  4.15s/it]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+ 80%|████████  | 161/200 [14:48<03:05,  4.76s/it]                                                 {'loss': 0.0865, 'grad_norm': 2.1419590053853654, 'learning_rate': 1.8533980447508137e-05, 'epoch': 4.03}
+ 80%|████████  | 161/200 [14:48<03:05,  4.76s/it] 81%|████████  | 162/200 [14:53<03:05,  4.87s/it]                                                 {'loss': 0.0687, 'grad_norm': 0.6475426171181783, 'learning_rate': 1.7860619515673033e-05, 'epoch': 4.05}
+ 81%|████████  | 162/200 [14:53<03:05,  4.87s/it] 82%|████████▏ | 163/200 [14:58<03:04,  4.98s/it]                                                 {'loss': 0.075, 'grad_norm': 1.2290976405100924, 'learning_rate': 1.7197048550474643e-05, 'epoch': 4.08}
+ 82%|████████▏ | 163/200 [14:58<03:04,  4.98s/it] 82%|████████▏ | 164/200 [15:03<03:01,  5.05s/it]                                                 {'loss': 0.071, 'grad_norm': 0.8157843133070666, 'learning_rate': 1.6543469682057106e-05, 'epoch': 4.1}
+ 82%|████████▏ | 164/200 [15:03<03:01,  5.05s/it] 82%|████████▎ | 165/200 [15:08<02:56,  5.04s/it]                                                 {'loss': 0.0768, 'grad_norm': 0.638878101453355, 'learning_rate': 1.5900081996875083e-05, 'epoch': 4.13}
+ 82%|████████▎ | 165/200 [15:08<02:56,  5.04s/it] 83%|████████▎ | 166/200 [15:13<02:52,  5.07s/it]                                                 {'loss': 0.0765, 'grad_norm': 0.6472410180941971, 'learning_rate': 1.526708147705013e-05, 'epoch': 4.15}
+ 83%|████████▎ | 166/200 [15:13<02:52,  5.07s/it] 84%|████████▎ | 167/200 [15:18<02:46,  5.05s/it]                                                 {'loss': 0.0545, 'grad_norm': 1.440414048984023, 'learning_rate': 1.4644660940672627e-05, 'epoch': 4.18}
+ 84%|████████▎ | 167/200 [15:18<02:46,  5.05s/it] 84%|████████▍ | 168/200 [15:23<02:40,  5.01s/it]                                                 {'loss': 0.0637, 'grad_norm': 0.7994533192745629, 'learning_rate': 1.4033009983067452e-05, 'epoch': 4.2}
+ 84%|████████▍ | 168/200 [15:23<02:40,  5.01s/it] 84%|████████▍ | 169/200 [15:30<02:54,  5.64s/it]                                                 {'loss': 0.0661, 'grad_norm': 0.7489212473140862, 'learning_rate': 1.3432314919041478e-05, 'epoch': 4.23}
+ 84%|████████▍ | 169/200 [15:30<02:54,  5.64s/it] 85%|████████▌ | 170/200 [15:36<02:44,  5.50s/it]                                                 {'loss': 0.0674, 'grad_norm': 1.1690364589137632, 'learning_rate': 1.2842758726130283e-05, 'epoch': 4.25}
+ 85%|████████▌ | 170/200 [15:36<02:44,  5.50s/it] 86%|████████▌ | 171/200 [15:41<02:35,  5.37s/it]                                                 {'loss': 0.0733, 'grad_norm': 1.3300150574204173, 'learning_rate': 1.22645209888614e-05, 'epoch': 4.28}
+ 86%|████████▌ | 171/200 [15:41<02:35,  5.37s/it] 86%|████████▌ | 172/200 [15:46<02:31,  5.40s/it]                                                 {'loss': 0.0646, 'grad_norm': 0.7772729940357982, 'learning_rate': 1.1697777844051105e-05, 'epoch': 4.31}
+ 86%|████████▌ | 172/200 [15:46<02:31,  5.40s/it] 86%|████████▋ | 173/200 [15:51<02:23,  5.33s/it]                                                 {'loss': 0.0626, 'grad_norm': 0.5708061112106048, 'learning_rate': 1.1142701927151456e-05, 'epoch': 4.33}
+ 86%|████████▋ | 173/200 [15:51<02:23,  5.33s/it] 87%|████████▋ | 174/200 [15:56<02:17,  5.27s/it]                                                 {'loss': 0.057, 'grad_norm': 0.6901117144520055, 'learning_rate': 1.0599462319663905e-05, 'epoch': 4.36}
+ 87%|████████▋ | 174/200 [15:56<02:17,  5.27s/it] 88%|████████▊ | 175/200 [16:01<02:09,  5.19s/it]                                                 {'loss': 0.0784, 'grad_norm': 1.3311198564626185, 'learning_rate': 1.006822449763537e-05, 'epoch': 4.38}
+ 88%|████████▊ | 175/200 [16:01<02:09,  5.19s/it] 88%|████████▊ | 176/200 [16:07<02:06,  5.27s/it]                                                 {'loss': 0.067, 'grad_norm': 0.7800757147156654, 'learning_rate': 9.549150281252633e-06, 'epoch': 4.41}
+ 88%|████████▊ | 176/200 [16:07<02:06,  5.27s/it] 88%|████████▊ | 177/200 [16:12<01:59,  5.21s/it]                                                 {'loss': 0.0638, 'grad_norm': 1.2845943339579446, 'learning_rate': 9.042397785550405e-06, 'epoch': 4.43}
+ 88%|████████▊ | 177/200 [16:12<01:59,  5.21s/it] 89%|████████▉ | 178/200 [16:17<01:56,  5.28s/it]                                                 {'loss': 0.0581, 'grad_norm': 1.1261046557540075, 'learning_rate': 8.548121372247918e-06, 'epoch': 4.46}
+ 89%|████████▉ | 178/200 [16:17<01:56,  5.28s/it] 90%|████████▉ | 179/200 [16:24<02:01,  5.80s/it]                                                 {'loss': 0.065, 'grad_norm': 1.0206266571331022, 'learning_rate': 8.066471602728803e-06, 'epoch': 4.48}
+ 90%|████████▉ | 179/200 [16:24<02:01,  5.80s/it] 90%|█████████ | 180/200 [16:30<01:54,  5.73s/it]                                                 {'loss': 0.0699, 'grad_norm': 0.5606521514089965, 'learning_rate': 7.597595192178702e-06, 'epoch': 4.51}
+ 90%|█████████ | 180/200 [16:30<01:54,  5.73s/it] 90%|█████████ | 181/200 [16:35<01:47,  5.65s/it]                                                 {'loss': 0.0505, 'grad_norm': 0.6283070489898137, 'learning_rate': 7.1416349648943894e-06, 'epoch': 4.54}
+ 90%|█████████ | 181/200 [16:35<01:47,  5.65s/it] 91%|█████████ | 182/200 [16:40<01:38,  5.47s/it]                                                 {'loss': 0.0578, 'grad_norm': 0.9410940824755487, 'learning_rate': 6.698729810778065e-06, 'epoch': 4.56}
+ 91%|█████████ | 182/200 [16:40<01:38,  5.47s/it] 92%|█████████▏| 183/200 [16:46<01:31,  5.36s/it]                                                 {'loss': 0.0574, 'grad_norm': 0.69205760524307, 'learning_rate': 6.269014643030213e-06, 'epoch': 4.59}
+ 92%|█████████▏| 183/200 [16:46<01:31,  5.36s/it] 92%|█████████▏| 184/200 [16:51<01:24,  5.26s/it]                                                 {'loss': 0.0562, 'grad_norm': 0.5745519481019193, 'learning_rate': 5.852620357053651e-06, 'epoch': 4.61}
+ 92%|█████████▏| 184/200 [16:51<01:24,  5.26s/it] 92%|█████████▎| 185/200 [16:56<01:19,  5.30s/it]                                                 {'loss': 0.0738, 'grad_norm': 1.6067825983723527, 'learning_rate': 5.449673790581611e-06, 'epoch': 4.64}
+ 92%|█████████▎| 185/200 [16:56<01:19,  5.30s/it] 93%|█████████▎| 186/200 [17:03<01:20,  5.75s/it]                                                 {'loss': 0.053, 'grad_norm': 1.2818124069908305, 'learning_rate': 5.060297685041659e-06, 'epoch': 4.66}
+ 93%|█████████▎| 186/200 [17:03<01:20,  5.75s/it] 94%|█████████▎| 187/200 [17:08<01:12,  5.56s/it]                                                 {'loss': 0.0564, 'grad_norm': 0.6443559338519824, 'learning_rate': 4.684610648167503e-06, 'epoch': 4.69}
+ 94%|█████████▎| 187/200 [17:08<01:12,  5.56s/it] 94%|█████████▍| 188/200 [17:13<01:06,  5.50s/it]                                                 {'loss': 0.0633, 'grad_norm': 0.9293957848519633, 'learning_rate': 4.322727117869951e-06, 'epoch': 4.71}
+ 94%|█████████▍| 188/200 [17:13<01:06,  5.50s/it] 94%|█████████▍| 189/200 [17:18<00:58,  5.32s/it]                                                 {'loss': 0.0514, 'grad_norm': 0.6482675910671567, 'learning_rate': 3.974757327377981e-06, 'epoch': 4.74}
+ 94%|█████████▍| 189/200 [17:18<00:58,  5.32s/it] 95%|█████████▌| 190/200 [17:23<00:53,  5.30s/it]                                                 {'loss': 0.0714, 'grad_norm': 0.8388238330843812, 'learning_rate': 3.6408072716606346e-06, 'epoch': 4.76}
+ 95%|█████████▌| 190/200 [17:23<00:53,  5.30s/it] 96%|█████████▌| 191/200 [17:30<00:52,  5.83s/it]                                                 {'loss': 0.051, 'grad_norm': 0.7031241563199685, 'learning_rate': 3.3209786751399187e-06, 'epoch': 4.79}
+ 96%|█████████▌| 191/200 [17:30<00:52,  5.83s/it] 96%|█████████▌| 192/200 [17:35<00:44,  5.57s/it]                                                 {'loss': 0.0561, 'grad_norm': 2.248699252058994, 'learning_rate': 3.0153689607045845e-06, 'epoch': 4.82}
+ 96%|█████████▌| 192/200 [17:35<00:44,  5.57s/it] 96%|█████████▋| 193/200 [17:41<00:38,  5.51s/it]                                                 {'loss': 0.0501, 'grad_norm': 0.7040524979940461, 'learning_rate': 2.724071220034158e-06, 'epoch': 4.84}
+ 96%|█████████▋| 193/200 [17:41<00:38,  5.51s/it] 97%|█████████▋| 194/200 [17:46<00:32,  5.41s/it]                                                 {'loss': 0.047, 'grad_norm': 1.2309214959139811, 'learning_rate': 2.4471741852423237e-06, 'epoch': 4.87}
+ 97%|█████████▋| 194/200 [17:46<00:32,  5.41s/it] 98%|█████████▊| 195/200 [17:51<00:26,  5.39s/it]                                                 {'loss': 0.0557, 'grad_norm': 0.5905538761000863, 'learning_rate': 2.1847622018482283e-06, 'epoch': 4.89}
+ 98%|█████████▊| 195/200 [17:51<00:26,  5.39s/it] 98%|█████████▊| 196/200 [17:56<00:21,  5.31s/it]                                                 {'loss': 0.0603, 'grad_norm': 0.7111560476606077, 'learning_rate': 1.9369152030840556e-06, 'epoch': 4.92}
+ 98%|█████████▊| 196/200 [17:56<00:21,  5.31s/it] 98%|█████████▊| 197/200 [18:02<00:15,  5.31s/it]                                                 {'loss': 0.0571, 'grad_norm': 1.260889277346929, 'learning_rate': 1.70370868554659e-06, 'epoch': 4.94}
+ 98%|█████████▊| 197/200 [18:02<00:15,  5.31s/it] 99%|█████████▉| 198/200 [18:07<00:10,  5.25s/it]                                                 {'loss': 0.0507, 'grad_norm': 1.3497629643078017, 'learning_rate': 1.4852136862001764e-06, 'epoch': 4.97}
+ 99%|█████████▉| 198/200 [18:07<00:10,  5.25s/it]100%|█████████▉| 199/200 [18:12<00:05,  5.17s/it]                                                 {'loss': 0.0743, 'grad_norm': 0.8076028566771891, 'learning_rate': 1.2814967607382432e-06, 'epoch': 4.99}
+100%|█████████▉| 199/200 [18:12<00:05,  5.17s/it]100%|██████████| 200/200 [18:13<00:00,  3.95s/it]                                                 {'loss': 0.0411, 'grad_norm': 0.8076028566771891, 'learning_rate': 1.0926199633097157e-06, 'epoch': 5.0}
+100%|██████████| 200/200 [18:13<00:00,  3.95s/it][INFO|trainer.py:4074] 2025-09-26 14:39:33,662 >> Saving model checkpoint to saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200
+[INFO|configuration_utils.py:478] 2025-09-26 14:39:33,674 >> Configuration saved in saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200/config.json
+[INFO|configuration_utils.py:869] 2025-09-26 14:39:33,679 >> Configuration saved in saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200/generation_config.json
+[INFO|modeling_utils.py:4180] 2025-09-26 14:39:51,285 >> The model is bigger than the maximum size per checkpoint (5GB) and is going to be split in 4 checkpoint shards. You can find where each parameters has been saved in the index located at saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200/model.safetensors.index.json.
+[INFO|tokenization_utils_base.py:2393] 2025-09-26 14:39:51,291 >> chat template saved in saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200/chat_template.jinja
+[INFO|tokenization_utils_base.py:2562] 2025-09-26 14:39:51,314 >> tokenizer config file saved in saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2571] 2025-09-26 14:39:51,319 >> Special tokens file saved in saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200/special_tokens_map.json
+[2025-09-26 14:39:51,500] [INFO] [logging.py:107:log_dist] [Rank 0] [Torch] Checkpoint global_step196 is about to be saved!
+[2025-09-26 14:39:51,566] [INFO] [logging.py:107:log_dist] [Rank 0] Saving model checkpoint: saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200/global_step196/zero_pp_rank_0_mp_rank_00_model_states.pt
+[2025-09-26 14:39:51,566] [INFO] [torch_checkpoint_engine.py:21:save] [Torch] Saving saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200/global_step196/zero_pp_rank_0_mp_rank_00_model_states.pt...
+[2025-09-26 14:39:51,880] [INFO] [torch_checkpoint_engine.py:23:save] [Torch] Saved saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200/global_step196/zero_pp_rank_0_mp_rank_00_model_states.pt.
+[2025-09-26 14:39:52,120] [INFO] [torch_checkpoint_engine.py:21:save] [Torch] Saving saves/qwen2_omni-7b/full/ami-rag-with-audio-sharegpt-canary-v2/checkpoint-200/global_step196/zero_pp_rank_0_mp_rank_00_optim_states.pt...
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 967, in save
+[rank0]:     _save(
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 1268, in _save
+[rank0]:     zip_file.write_record(name, storage, num_bytes)
+[rank0]: RuntimeError: [enforce fail at inline_container.cc:858] . PytorchStreamWriter failed writing file data/1: file write failed
+
+[rank0]: During handling of the above exception, another exception occurred:
+
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 23, in <module>
+[rank0]:     launch()
+[rank0]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 19, in launch
+[rank0]:     run_exp()
+[rank0]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 110, in run_exp
+[rank0]:     _training_function(config={"args": args, "callbacks": callbacks})
+[rank0]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 72, in _training_function
+[rank0]:     run_sft(model_args, data_args, training_args, finetuning_args, generating_args, callbacks)
+[rank0]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/sft/workflow.py", line 96, in run_sft
+[rank0]:     train_result = trainer.train(resume_from_checkpoint=training_args.resume_from_checkpoint)
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2238, in train
+[rank0]:     return inner_training_loop(
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2664, in _inner_training_loop
+[rank0]:     self._maybe_log_save_evaluate(
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3144, in _maybe_log_save_evaluate
+[rank0]:     self._save_checkpoint(model, trial)
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3252, in _save_checkpoint
+[rank0]:     self._save_optimizer_and_scheduler(output_dir)
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3368, in _save_optimizer_and_scheduler
+[rank0]:     self.model_wrapped.save_checkpoint(output_dir)
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3335, in save_checkpoint
+[rank0]:     self._save_zero_checkpoint(save_dir, tag)
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3696, in _save_zero_checkpoint
+[rank0]:     self.checkpoint_engine.save(zero_sd, zero_checkpoint_name)
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/checkpoint_engine/torch_checkpoint_engine.py", line 22, in save
+[rank0]:     torch.save(state_dict, path)
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 966, in save
+[rank0]:     with _open_zipfile_writer(f) as opened_zipfile:
+[rank0]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 798, in __exit__
+[rank0]:     self.file_like.write_end_of_file()
+[rank0]: RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 3328 vs 3220
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 967, in save
+[rank3]:     _save(
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 1268, in _save
+[rank3]:     zip_file.write_record(name, storage, num_bytes)
+[rank3]: RuntimeError: [enforce fail at inline_container.cc:858] . PytorchStreamWriter failed writing file data/1: file write failed
+
+[rank3]: During handling of the above exception, another exception occurred:
+
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 23, in <module>
+[rank3]:     launch()
+[rank3]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 19, in launch
+[rank3]:     run_exp()
+[rank3]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 110, in run_exp
+[rank3]:     _training_function(config={"args": args, "callbacks": callbacks})
+[rank3]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 72, in _training_function
+[rank3]:     run_sft(model_args, data_args, training_args, finetuning_args, generating_args, callbacks)
+[rank3]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/sft/workflow.py", line 96, in run_sft
+[rank3]:     train_result = trainer.train(resume_from_checkpoint=training_args.resume_from_checkpoint)
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2238, in train
+[rank3]:     return inner_training_loop(
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2664, in _inner_training_loop
+[rank3]:     self._maybe_log_save_evaluate(
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3144, in _maybe_log_save_evaluate
+[rank3]:     self._save_checkpoint(model, trial)
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3252, in _save_checkpoint
+[rank3]:     self._save_optimizer_and_scheduler(output_dir)
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3368, in _save_optimizer_and_scheduler
+[rank3]:     self.model_wrapped.save_checkpoint(output_dir)
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3335, in save_checkpoint
+[rank3]:     self._save_zero_checkpoint(save_dir, tag)
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3696, in _save_zero_checkpoint
+[rank3]:     self.checkpoint_engine.save(zero_sd, zero_checkpoint_name)
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/checkpoint_engine/torch_checkpoint_engine.py", line 22, in save
+[rank3]:     torch.save(state_dict, path)
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 966, in save
+[rank3]:     with _open_zipfile_writer(f) as opened_zipfile:
+[rank3]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 798, in __exit__
+[rank3]:     self.file_like.write_end_of_file()
+[rank3]: RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 3328 vs 3220
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 967, in save
+[rank1]:     _save(
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 1268, in _save
+[rank1]:     zip_file.write_record(name, storage, num_bytes)
+[rank1]: RuntimeError: [enforce fail at inline_container.cc:858] . PytorchStreamWriter failed writing file data/1: file write failed
+
+[rank1]: During handling of the above exception, another exception occurred:
+
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 23, in <module>
+[rank1]:     launch()
+[rank1]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 19, in launch
+[rank1]:     run_exp()
+[rank1]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 110, in run_exp
+[rank1]:     _training_function(config={"args": args, "callbacks": callbacks})
+[rank1]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 72, in _training_function
+[rank1]:     run_sft(model_args, data_args, training_args, finetuning_args, generating_args, callbacks)
+[rank1]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/sft/workflow.py", line 96, in run_sft
+[rank1]:     train_result = trainer.train(resume_from_checkpoint=training_args.resume_from_checkpoint)
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2238, in train
+[rank1]:     return inner_training_loop(
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2664, in _inner_training_loop
+[rank1]:     self._maybe_log_save_evaluate(
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3144, in _maybe_log_save_evaluate
+[rank1]:     self._save_checkpoint(model, trial)
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3252, in _save_checkpoint
+[rank1]:     self._save_optimizer_and_scheduler(output_dir)
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3368, in _save_optimizer_and_scheduler
+[rank1]:     self.model_wrapped.save_checkpoint(output_dir)
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3335, in save_checkpoint
+[rank1]:     self._save_zero_checkpoint(save_dir, tag)
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3696, in _save_zero_checkpoint
+[rank1]:     self.checkpoint_engine.save(zero_sd, zero_checkpoint_name)
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/checkpoint_engine/torch_checkpoint_engine.py", line 22, in save
+[rank1]:     torch.save(state_dict, path)
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 966, in save
+[rank1]:     with _open_zipfile_writer(f) as opened_zipfile:
+[rank1]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 798, in __exit__
+[rank1]:     self.file_like.write_end_of_file()
+[rank1]: RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 3328 vs 3220
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 967, in save
+[rank7]:     _save(
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 1268, in _save
+[rank7]:     zip_file.write_record(name, storage, num_bytes)
+[rank7]: RuntimeError: [enforce fail at inline_container.cc:858] . PytorchStreamWriter failed writing file data/1: file write failed
+
+[rank7]: During handling of the above exception, another exception occurred:
+
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 23, in <module>
+[rank7]:     launch()
+[rank7]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 19, in launch
+[rank7]:     run_exp()
+[rank7]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 110, in run_exp
+[rank7]:     _training_function(config={"args": args, "callbacks": callbacks})
+[rank7]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 72, in _training_function
+[rank7]:     run_sft(model_args, data_args, training_args, finetuning_args, generating_args, callbacks)
+[rank7]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/sft/workflow.py", line 96, in run_sft
+[rank7]:     train_result = trainer.train(resume_from_checkpoint=training_args.resume_from_checkpoint)
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2238, in train
+[rank7]:     return inner_training_loop(
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2664, in _inner_training_loop
+[rank7]:     self._maybe_log_save_evaluate(
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3144, in _maybe_log_save_evaluate
+[rank7]:     self._save_checkpoint(model, trial)
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3252, in _save_checkpoint
+[rank7]:     self._save_optimizer_and_scheduler(output_dir)
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3368, in _save_optimizer_and_scheduler
+[rank7]:     self.model_wrapped.save_checkpoint(output_dir)
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3335, in save_checkpoint
+[rank7]:     self._save_zero_checkpoint(save_dir, tag)
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3696, in _save_zero_checkpoint
+[rank7]:     self.checkpoint_engine.save(zero_sd, zero_checkpoint_name)
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/checkpoint_engine/torch_checkpoint_engine.py", line 22, in save
+[rank7]:     torch.save(state_dict, path)
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 966, in save
+[rank7]:     with _open_zipfile_writer(f) as opened_zipfile:
+[rank7]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 798, in __exit__
+[rank7]:     self.file_like.write_end_of_file()
+[rank7]: RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 3328 vs 3220
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 967, in save
+[rank5]:     _save(
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 1268, in _save
+[rank5]:     zip_file.write_record(name, storage, num_bytes)
+[rank5]: RuntimeError: [enforce fail at inline_container.cc:858] . PytorchStreamWriter failed writing file data/1: file write failed
+
+[rank5]: During handling of the above exception, another exception occurred:
+
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 23, in <module>
+[rank5]:     launch()
+[rank5]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 19, in launch
+[rank5]:     run_exp()
+[rank5]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 110, in run_exp
+[rank5]:     _training_function(config={"args": args, "callbacks": callbacks})
+[rank5]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 72, in _training_function
+[rank5]:     run_sft(model_args, data_args, training_args, finetuning_args, generating_args, callbacks)
+[rank5]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/sft/workflow.py", line 96, in run_sft
+[rank5]:     train_result = trainer.train(resume_from_checkpoint=training_args.resume_from_checkpoint)
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2238, in train
+[rank5]:     return inner_training_loop(
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2664, in _inner_training_loop
+[rank5]:     self._maybe_log_save_evaluate(
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3144, in _maybe_log_save_evaluate
+[rank5]:     self._save_checkpoint(model, trial)
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3252, in _save_checkpoint
+[rank5]:     self._save_optimizer_and_scheduler(output_dir)
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3368, in _save_optimizer_and_scheduler
+[rank5]:     self.model_wrapped.save_checkpoint(output_dir)
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3335, in save_checkpoint
+[rank5]:     self._save_zero_checkpoint(save_dir, tag)
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3696, in _save_zero_checkpoint
+[rank5]:     self.checkpoint_engine.save(zero_sd, zero_checkpoint_name)
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/checkpoint_engine/torch_checkpoint_engine.py", line 22, in save
+[rank5]:     torch.save(state_dict, path)
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 966, in save
+[rank5]:     with _open_zipfile_writer(f) as opened_zipfile:
+[rank5]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 798, in __exit__
+[rank5]:     self.file_like.write_end_of_file()
+[rank5]: RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 3328 vs 3220
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 967, in save
+[rank2]:     _save(
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 1268, in _save
+[rank2]:     zip_file.write_record(name, storage, num_bytes)
+[rank2]: RuntimeError: [enforce fail at inline_container.cc:858] . PytorchStreamWriter failed writing file data/1: file write failed
+
+[rank2]: During handling of the above exception, another exception occurred:
+
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 23, in <module>
+[rank2]:     launch()
+[rank2]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 19, in launch
+[rank2]:     run_exp()
+[rank2]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 110, in run_exp
+[rank2]:     _training_function(config={"args": args, "callbacks": callbacks})
+[rank2]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 72, in _training_function
+[rank2]:     run_sft(model_args, data_args, training_args, finetuning_args, generating_args, callbacks)
+[rank2]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/sft/workflow.py", line 96, in run_sft
+[rank2]:     train_result = trainer.train(resume_from_checkpoint=training_args.resume_from_checkpoint)
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2238, in train
+[rank2]:     return inner_training_loop(
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2664, in _inner_training_loop
+[rank2]:     self._maybe_log_save_evaluate(
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3144, in _maybe_log_save_evaluate
+[rank2]:     self._save_checkpoint(model, trial)
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3252, in _save_checkpoint
+[rank2]:     self._save_optimizer_and_scheduler(output_dir)
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3368, in _save_optimizer_and_scheduler
+[rank2]:     self.model_wrapped.save_checkpoint(output_dir)
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3335, in save_checkpoint
+[rank2]:     self._save_zero_checkpoint(save_dir, tag)
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3696, in _save_zero_checkpoint
+[rank2]:     self.checkpoint_engine.save(zero_sd, zero_checkpoint_name)
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/checkpoint_engine/torch_checkpoint_engine.py", line 22, in save
+[rank2]:     torch.save(state_dict, path)
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 966, in save
+[rank2]:     with _open_zipfile_writer(f) as opened_zipfile:
+[rank2]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 798, in __exit__
+[rank2]:     self.file_like.write_end_of_file()
+[rank2]: RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 3328 vs 3220
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 967, in save
+[rank4]:     _save(
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 1268, in _save
+[rank4]:     zip_file.write_record(name, storage, num_bytes)
+[rank4]: RuntimeError: [enforce fail at inline_container.cc:858] . PytorchStreamWriter failed writing file data/1: file write failed
+
+[rank4]: During handling of the above exception, another exception occurred:
+
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 23, in <module>
+[rank4]:     launch()
+[rank4]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 19, in launch
+[rank4]:     run_exp()
+[rank4]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 110, in run_exp
+[rank4]:     _training_function(config={"args": args, "callbacks": callbacks})
+[rank4]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 72, in _training_function
+[rank4]:     run_sft(model_args, data_args, training_args, finetuning_args, generating_args, callbacks)
+[rank4]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/sft/workflow.py", line 96, in run_sft
+[rank4]:     train_result = trainer.train(resume_from_checkpoint=training_args.resume_from_checkpoint)
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2238, in train
+[rank4]:     return inner_training_loop(
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2664, in _inner_training_loop
+[rank4]:     self._maybe_log_save_evaluate(
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3144, in _maybe_log_save_evaluate
+[rank4]:     self._save_checkpoint(model, trial)
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3252, in _save_checkpoint
+[rank4]:     self._save_optimizer_and_scheduler(output_dir)
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3368, in _save_optimizer_and_scheduler
+[rank4]:     self.model_wrapped.save_checkpoint(output_dir)
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3335, in save_checkpoint
+[rank4]:     self._save_zero_checkpoint(save_dir, tag)
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3696, in _save_zero_checkpoint
+[rank4]:     self.checkpoint_engine.save(zero_sd, zero_checkpoint_name)
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/checkpoint_engine/torch_checkpoint_engine.py", line 22, in save
+[rank4]:     torch.save(state_dict, path)
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 966, in save
+[rank4]:     with _open_zipfile_writer(f) as opened_zipfile:
+[rank4]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 798, in __exit__
+[rank4]:     self.file_like.write_end_of_file()
+[rank4]: RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 3328 vs 3220
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 967, in save
+[rank6]:     _save(
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 1268, in _save
+[rank6]:     zip_file.write_record(name, storage, num_bytes)
+[rank6]: RuntimeError: [enforce fail at inline_container.cc:858] . PytorchStreamWriter failed writing file data/1: file write failed
+
+[rank6]: During handling of the above exception, another exception occurred:
+
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 23, in <module>
+[rank6]:     launch()
+[rank6]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py", line 19, in launch
+[rank6]:     run_exp()
+[rank6]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 110, in run_exp
+[rank6]:     _training_function(config={"args": args, "callbacks": callbacks})
+[rank6]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/tuner.py", line 72, in _training_function
+[rank6]:     run_sft(model_args, data_args, training_args, finetuning_args, generating_args, callbacks)
+[rank6]:   File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/train/sft/workflow.py", line 96, in run_sft
+[rank6]:     train_result = trainer.train(resume_from_checkpoint=training_args.resume_from_checkpoint)
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2238, in train
+[rank6]:     return inner_training_loop(
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 2664, in _inner_training_loop
+[rank6]:     self._maybe_log_save_evaluate(
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3144, in _maybe_log_save_evaluate
+[rank6]:     self._save_checkpoint(model, trial)
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3252, in _save_checkpoint
+[rank6]:     self._save_optimizer_and_scheduler(output_dir)
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/transformers/trainer.py", line 3368, in _save_optimizer_and_scheduler
+[rank6]:     self.model_wrapped.save_checkpoint(output_dir)
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3335, in save_checkpoint
+[rank6]:     self._save_zero_checkpoint(save_dir, tag)
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/engine.py", line 3696, in _save_zero_checkpoint
+[rank6]:     self.checkpoint_engine.save(zero_sd, zero_checkpoint_name)
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/runtime/checkpoint_engine/torch_checkpoint_engine.py", line 22, in save
+[rank6]:     torch.save(state_dict, path)
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 966, in save
+[rank6]:     with _open_zipfile_writer(f) as opened_zipfile:
+[rank6]:   File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/serialization.py", line 798, in __exit__
+[rank6]:     self.file_like.write_end_of_file()
+[rank6]: RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 3328 vs 3220
+Exception ignored in atexit callback: <function matmul_ext_update_autotune_table at 0x15544175b910>
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 480, in matmul_ext_update_autotune_table
+    fp16_matmul._update_autotune_table()
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 457, in _update_autotune_table
+    TritonMatmul._update_autotune_table(__class__.__name__ + "_2d_kernel", __class__._2d_kernel)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 186, in _update_autotune_table
+    cache_manager.put(autotune_table)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 103, in put
+    with open(self.file_path + ".tmp", 'wb') as handle:
+OSError: [Errno 122] Disk quota exceeded
+Exception ignored in atexit callback: <function matmul_ext_update_autotune_table at 0x15544175f910>
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 480, in matmul_ext_update_autotune_table
+    fp16_matmul._update_autotune_table()
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 457, in _update_autotune_table
+    TritonMatmul._update_autotune_table(__class__.__name__ + "_2d_kernel", __class__._2d_kernel)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 186, in _update_autotune_table
+    cache_manager.put(autotune_table)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 103, in put
+    with open(self.file_path + ".tmp", 'wb') as handle:
+OSError: [Errno 122] Disk quota exceeded
+Exception ignored in atexit callback: <function matmul_ext_update_autotune_table at 0x15544175f910>
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 480, in matmul_ext_update_autotune_table
+    fp16_matmul._update_autotune_table()
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 457, in _update_autotune_table
+    TritonMatmul._update_autotune_table(__class__.__name__ + "_2d_kernel", __class__._2d_kernel)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 186, in _update_autotune_table
+    cache_manager.put(autotune_table)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 103, in put
+    with open(self.file_path + ".tmp", 'wb') as handle:
+OSError: [Errno 122] Disk quota exceeded
+Exception ignored in atexit callback: <function matmul_ext_update_autotune_table at 0x15544175f910>
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 480, in matmul_ext_update_autotune_table
+    fp16_matmul._update_autotune_table()
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 457, in _update_autotune_table
+    TritonMatmul._update_autotune_table(__class__.__name__ + "_2d_kernel", __class__._2d_kernel)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 186, in _update_autotune_table
+    cache_manager.put(autotune_table)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 103, in put
+    with open(self.file_path + ".tmp", 'wb') as handle:
+OSError: [Errno 122] Disk quota exceeded
+Exception ignored in atexit callback: <function matmul_ext_update_autotune_table at 0x15544175f910>
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 480, in matmul_ext_update_autotune_table
+    fp16_matmul._update_autotune_table()
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 457, in _update_autotune_table
+    TritonMatmul._update_autotune_table(__class__.__name__ + "_2d_kernel", __class__._2d_kernel)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 186, in _update_autotune_table
+    cache_manager.put(autotune_table)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 103, in put
+    with open(self.file_path + ".tmp", 'wb') as handle:
+OSError: [Errno 122] Disk quota exceeded
+Exception ignored in atexit callback: <function matmul_ext_update_autotune_table at 0x15544175f910>
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 480, in matmul_ext_update_autotune_table
+    fp16_matmul._update_autotune_table()
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 457, in _update_autotune_table
+    TritonMatmul._update_autotune_table(__class__.__name__ + "_2d_kernel", __class__._2d_kernel)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 186, in _update_autotune_table
+    cache_manager.put(autotune_table)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 103, in put
+    with open(self.file_path + ".tmp", 'wb') as handle:
+OSError: [Errno 122] Disk quota exceeded
+Exception ignored in atexit callback: <function matmul_ext_update_autotune_table at 0x15544175f910>
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 480, in matmul_ext_update_autotune_table
+    fp16_matmul._update_autotune_table()
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 457, in _update_autotune_table
+    TritonMatmul._update_autotune_table(__class__.__name__ + "_2d_kernel", __class__._2d_kernel)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 186, in _update_autotune_table
+    cache_manager.put(autotune_table)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 103, in put
+    with open(self.file_path + ".tmp", 'wb') as handle:
+OSError: [Errno 122] Disk quota exceeded
+Exception ignored in atexit callback: <function matmul_ext_update_autotune_table at 0x15544175f910>
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 480, in matmul_ext_update_autotune_table
+    fp16_matmul._update_autotune_table()
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 457, in _update_autotune_table
+    TritonMatmul._update_autotune_table(__class__.__name__ + "_2d_kernel", __class__._2d_kernel)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 186, in _update_autotune_table
+    cache_manager.put(autotune_table)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 103, in put
+    with open(self.file_path + ".tmp", 'wb') as handle:
+OSError: [Errno 122] Disk quota exceeded
+100%|██████████| 200/200 [18:48<00:00,  5.64s/it]
+W0926 14:40:03.694000 3200706 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 3200778 closing signal SIGTERM
+W0926 14:40:03.695000 3200706 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 3200779 closing signal SIGTERM
+W0926 14:40:03.695000 3200706 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 3200781 closing signal SIGTERM
+W0926 14:40:03.695000 3200706 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 3200782 closing signal SIGTERM
+W0926 14:40:03.695000 3200706 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 3200783 closing signal SIGTERM
+W0926 14:40:03.695000 3200706 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 3200784 closing signal SIGTERM
+W0926 14:40:03.695000 3200706 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 3200785 closing signal SIGTERM
+E0926 14:40:06.942000 3200706 site-packages/torch/distributed/elastic/multiprocessing/api.py:874] failed (exitcode: 1) local_rank: 2 (pid: 3200780) of binary: /mnt/home/zhenwan.nlp/miniconda3/envs/factory/bin/python3.10
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 277, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-09-26_14:40:03
+  host      : cnode1-005.cm.cluster
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 3200780)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/bin/llamafactory-cli", line 7, in <module>
+    sys.exit(main())
+  File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/cli.py", line 130, in main
+    process = subprocess.run(
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['torchrun', '--nnodes', '1', '--node_rank', '0', '--nproc_per_node', '8', '--master_addr', '127.0.0.1', '--master_port', '50769', '/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/src/llamafactory/launcher.py', 'examples/rag_train_full/qwen2_5omni_full_sft_ami_with_audio_rag.yaml']' returned non-zero exit status 1.
+Exception ignored in atexit callback: <function matmul_ext_update_autotune_table at 0x155450263c70>
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 480, in matmul_ext_update_autotune_table
+    fp16_matmul._update_autotune_table()
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 457, in _update_autotune_table
+    TritonMatmul._update_autotune_table(__class__.__name__ + "_2d_kernel", __class__._2d_kernel)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 186, in _update_autotune_table
+    cache_manager.put(autotune_table)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/factory/lib/python3.10/site-packages/deepspeed/ops/transformer/inference/triton/matmul_ext.py", line 103, in put
+    with open(self.file_path + ".tmp", 'wb') as handle:
+OSError: [Errno 122] Disk quota exceeded

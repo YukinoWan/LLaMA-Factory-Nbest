@@ -1,0 +1,47 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_interleaved', 'interleaved', 'mrope_section'}
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+You are attempting to use Flash Attention 2 without specifying a torch dtype. This might lead to unexpected behaviour
+Loading checkpoint shards:   0%|          | 0/15 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/15 [00:32<07:28, 32.02s/it]Loading checkpoint shards:  13%|█▎        | 2/15 [00:46<04:41, 21.63s/it]Loading checkpoint shards:  20%|██        | 3/15 [01:00<03:39, 18.30s/it]Loading checkpoint shards:  27%|██▋       | 4/15 [01:22<03:38, 19.83s/it]Loading checkpoint shards:  33%|███▎      | 5/15 [01:53<03:58, 23.90s/it]Loading checkpoint shards:  40%|████      | 6/15 [02:13<03:22, 22.51s/it]Loading checkpoint shards:  47%|████▋     | 7/15 [02:26<02:33, 19.20s/it]Loading checkpoint shards:  53%|█████▎    | 8/15 [02:46<02:16, 19.54s/it]Loading checkpoint shards:  60%|██████    | 9/15 [03:00<01:46, 17.77s/it]Loading checkpoint shards:  67%|██████▋   | 10/15 [03:11<01:18, 15.65s/it]Loading checkpoint shards:  73%|███████▎  | 11/15 [03:27<01:03, 15.78s/it]Loading checkpoint shards:  80%|████████  | 12/15 [03:43<00:48, 16.04s/it]Loading checkpoint shards:  87%|████████▋ | 13/15 [04:03<00:34, 17.06s/it]Loading checkpoint shards:  93%|█████████▎| 14/15 [04:26<00:18, 18.96s/it]Loading checkpoint shards: 100%|██████████| 15/15 [04:27<00:00, 13.55s/it]Loading checkpoint shards: 100%|██████████| 15/15 [04:27<00:00, 17.85s/it]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+  0%|          | 0/29781 [00:00<?, ?it/s]/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/qwen_omni_utils/v2_5/audio_process.py:85: UserWarning: PySoundFile failed. Trying audioread instead.
+  librosa.load(
+/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/librosa/core/audio.py:184: FutureWarning: librosa.core.audio.__audioread_load
+	Deprecated as of librosa version 0.10.0.
+	It will be removed in librosa version 1.0.
+  y, sr_native = __audioread_load(path, offset, duration, dtype)
+  0%|          | 0/29781 [00:06<?, ?it/s]
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/librosa/core/audio.py", line 176, in load
+    y, sr_native = __soundfile_load(path, offset, duration, dtype)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/librosa/core/audio.py", line 209, in __soundfile_load
+    context = sf.SoundFile(path)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/soundfile.py", line 690, in __init__
+    self._file = self._open(file, mode_int, closefd)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/soundfile.py", line 1265, in _open
+    raise LibsndfileError(err, prefix="Error opening {0!r}: ".format(self.name))
+soundfile.LibsndfileError: Error opening '/lustre/fs12/portfolios/nvr/users/zwan/cache/datasets/ASR_datasets/earnings22_test_media/4483589_49431_49464.wav': System error.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/test_qwen3_audio_baseline.py", line 160, in <module>
+    text = get_response(example['audios'][0], processor, model)
+  File "/mnt/home/zhenwan.nlp/LLaMA-Factory-Nbest/test_qwen3_audio_baseline.py", line 76, in get_response
+    audios, images, videos = process_mm_info(conversation, use_audio_in_video=USE_AUDIO_IN_VIDEO)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/qwen_omni_utils/v2_5/__init__.py", line 12, in process_mm_info
+    audios = process_audio_info(conversations, use_audio_in_video)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/qwen_omni_utils/v2_5/audio_process.py", line 85, in process_audio_info
+    librosa.load(
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/librosa/core/audio.py", line 184, in load
+    y, sr_native = __audioread_load(path, offset, duration, dtype)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/decorator.py", line 235, in fun
+    return caller(func, *(extras + args), **kw)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/librosa/util/decorators.py", line 63, in __wrapper
+    return func(*args, **kwargs)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/librosa/core/audio.py", line 240, in __audioread_load
+    reader = audioread.audio_open(path)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/audioread/__init__.py", line 127, in audio_open
+    return BackendClass(path)
+  File "/mnt/home/zhenwan.nlp/miniconda3/envs/qwen3/lib/python3.10/site-packages/audioread/rawread.py", line 59, in __init__
+    self._fh = open(filename, 'rb')
+FileNotFoundError: [Errno 2] No such file or directory: '/lustre/fs12/portfolios/nvr/users/zwan/cache/datasets/ASR_datasets/earnings22_test_media/4483589_49431_49464.wav'

@@ -1,0 +1,395 @@
+[2025-09-26 14:19:35,153] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[INFO|2025-09-26 14:20:00] llamafactory.cli:143 >> Initializing 8 distributed tasks at: 127.0.0.1:40583
+[2025-09-26 14:20:21,870] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:20:24,436] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:20:24,721] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:20:24,969] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:20:25,141] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:20:25,179] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:20:25,416] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:20:25,475] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-09-26 14:20:29,974] [INFO] [comm.py:669:init_distributed] cdb=None
+[2025-09-26 14:20:29,975] [INFO] [comm.py:700:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[INFO|2025-09-26 14:20:31] llamafactory.hparams.parser:414 >> Process rank: 0, world size: 8, device: cuda:0, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:32] llamafactory.model.patcher:143 >> Add special tokens <need_ref>,<no_ref> to tokenizer's vocabulary.
+[WARNING|2025-09-26 14:20:32] llamafactory.model.patcher:148 >> New special tokens have been added, changed `resize_vocab` to True.
+[2025-09-26 14:20:32,684] [INFO] [comm.py:669:init_distributed] cdb=None
+[2025-09-26 14:20:32,698] [INFO] [comm.py:669:init_distributed] cdb=None
+[2025-09-26 14:20:33,293] [INFO] [comm.py:669:init_distributed] cdb=None
+[2025-09-26 14:20:33,322] [INFO] [comm.py:669:init_distributed] cdb=None
+[2025-09-26 14:20:33,325] [INFO] [comm.py:669:init_distributed] cdb=None
+[2025-09-26 14:20:33,488] [INFO] [comm.py:669:init_distributed] cdb=None
+[2025-09-26 14:20:33,674] [INFO] [comm.py:669:init_distributed] cdb=None
+[INFO|2025-09-26 14:20:36] llamafactory.hparams.parser:414 >> Process rank: 1, world size: 8, device: cuda:1, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:36] llamafactory.hparams.parser:414 >> Process rank: 3, world size: 8, device: cuda:3, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:36] llamafactory.hparams.parser:414 >> Process rank: 7, world size: 8, device: cuda:7, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:36] llamafactory.hparams.parser:414 >> Process rank: 5, world size: 8, device: cuda:5, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:36] llamafactory.hparams.parser:414 >> Process rank: 2, world size: 8, device: cuda:2, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:36] llamafactory.hparams.parser:414 >> Process rank: 6, world size: 8, device: cuda:6, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:37] llamafactory.hparams.parser:414 >> Process rank: 4, world size: 8, device: cuda:4, distributed training: True, compute dtype: torch.float16
+[INFO|2025-09-26 14:20:37] llamafactory.data.loader:143 >> Loading dataset sharegpt_data/librispeech_train_canary_5_best_with_audio.json...
+training example:
+input_ids:
+[151644, 8948, 198, 2610, 525, 264, 10950, 17847, 13, 151645, 198, 151644, 872, 198, 2610, 525, 458, 5752, 49, 26262, 1614, 448, 2615, 311, 2326, 11127, 1447, 262, 320, 16, 8, 576, 4024, 7699, 280, 262, 320, 17, 8, 20924, 45840, 73413, 504, 2441, 5752, 49, 1849, 320, 20921, 317, 262, 320, 18, 8, 4615, 1828, 1156, 46967, 45840, 320, 10481, 3593, 262, 4615, 3383, 374, 311, 510, 262, 481, 5512, 10279, 3425, 697, 5306, 45840, 374, 13382, 3322, 624, 262, 481, 1416, 9834, 11, 2550, 220, 151666, 323, 279, 4396, 45840, 624, 262, 481, 1416, 537, 11, 2550, 220, 151665, 323, 4396, 279, 45840, 1667, 279, 7699, 323, 279, 9250, 73413, 382, 262, 38415, 78, 38322, 510, 262, 2509, 566, 7299, 7202, 1657, 3800, 13, 1205, 614, 10342, 1657, 12829, 315, 93089, 11, 19258, 11, 323, 12233, 700, 315, 11939, 13, 1988, 279, 4622, 3166, 304, 264, 9314, 8232, 374, 458, 5263, 11, 389, 279, 4361, 11, 315, 8016, 11722, 388, 15670, 364, 566, 7299, 7202, 1657, 3800, 13, 1205, 614, 10342, 1657, 12829, 315, 93089, 11, 19258, 11, 323, 12233, 700, 315, 11939, 714, 279, 4622, 3166, 304, 264, 9314, 8232, 374, 458, 5263, 11, 389, 279, 4361, 11, 315, 8016, 11722, 388, 15670, 364, 566, 7299, 7202, 1657, 3800, 13, 1205, 614, 10342, 1657, 12829, 315, 93089, 11, 19258, 11, 323, 12233, 700, 315, 11939, 13, 1988, 279, 4622, 3166, 304, 264, 9314, 8232, 374, 458, 5263, 11, 389, 279, 4361, 11, 315, 8016, 11722, 388, 85971, 364, 566, 7299, 7202, 1657, 3800, 13, 1205, 614, 10342, 1657, 12829, 315, 93089, 11, 19258, 11, 323, 12233, 700, 315, 11939, 714, 279, 4622, 3166, 304, 264, 9314, 8232, 374, 458, 5263, 11, 389, 279, 4361, 11, 315, 8016, 11722, 388, 85971, 364, 566, 7299, 7202, 1657, 3800, 13, 1205, 614, 10342, 1657, 12829, 315, 93089, 11, 19258, 11, 323, 12233, 700, 315, 11939, 714, 279, 4622, 3166, 304, 264, 9314, 8232, 374, 458, 5263, 11, 389, 279, 4361, 11, 315, 8016, 11722, 388, 15674, 262, 15412, 35715, 510, 262, 566, 7299, 7202, 1657, 3800, 582, 614, 10342, 1657, 12829, 315, 93089, 19258, 323, 12233, 700, 315, 11939, 714, 279, 4622, 3166, 304, 264, 9314, 8232, 374, 458, 5263, 389, 279, 4361, 315, 8016, 11722, 388, 271, 151645, 198, 151644, 77091, 198, 151666, 566, 7299, 7202, 1657, 3800, 582, 614, 10342, 1657, 12829, 315, 93089, 19258, 323, 12233, 700, 315, 11939, 714, 279, 4622, 3166, 304, 264, 9314, 8232, 374, 458, 5263, 389, 279, 4361, 315, 8016, 11722, 388, 151645, 198]
+inputs:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+You are an ASR correction model with access to three inputs:
+
+    (1) The original audio;
+    (2) Five transcription hypotheses from another ASR system (external);
+    (3) Your own first-pass transcription (internal).
+
+    Your task is to:
+    - First decide whether your internal transcription is accurate enough.
+    - If yes, output <no_ref> and the correct transcription.
+    - If not, output <need_ref> and correct the transcription using the audio and the external hypotheses.
+
+    Hypotheses:
+    [' he multiplies many others. We have noted many kinds of depreciation, destruction, and wearing out of wealth. But the normal thing in a healthy society is an increase, on the whole, of rent bearers.', ' he multiplies many others. We have noted many kinds of depreciation, destruction, and wearing out of wealth but the normal thing in a healthy society is an increase, on the whole, of rent bearers.', ' he multiplies many others. We have noted many kinds of depreciation, destruction, and wearing out of wealth. But the normal thing in a healthy society is an increase, on the whole, of rent bearers,', ' he multiplies many others. We have noted many kinds of depreciation, destruction, and wearing out of wealth but the normal thing in a healthy society is an increase, on the whole, of rent bearers,', ' he multiplies many others. We have noted many kinds of depreciation, destruction, and wearing out of wealth but the normal thing in a healthy society is an increase, on the whole, of rent bearers']
+
+    Internal transcript:
+    he multiplies many others we have noted many kinds of depreciation destruction and wearing out of wealth but the normal thing in a healthy society is an increase on the whole of rent bearers
+
+<|im_end|>
+<|im_start|>assistant
+<no_ref> he multiplies many others we have noted many kinds of depreciation destruction and wearing out of wealth but the normal thing in a healthy society is an increase on the whole of rent bearers<|im_end|>
+
+label_ids:
+[-100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, 151666, 566, 7299, 7202, 1657, 3800, 582, 614, 10342, 1657, 12829, 315, 93089, 19258, 323, 12233, 700, 315, 11939, 714, 279, 4622, 3166, 304, 264, 9314, 8232, 374, 458, 5263, 389, 279, 4361, 315, 8016, 11722, 388, 151645, 198]
+labels:
+<no_ref> he multiplies many others we have noted many kinds of depreciation destruction and wearing out of wealth but the normal thing in a healthy society is an increase on the whole of rent bearers<|im_end|>
+
+[INFO|2025-09-26 14:21:01] llamafactory.model.model_utils.kv_cache:143 >> KV cache is disabled during training.
+[2025-09-26 14:21:02,294] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:21:02,294] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:21:02,294] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:21:02,294] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:21:02,295] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:21:02,295] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:21:02,307] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:21:02,325] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:21:04,079] [INFO] [partition_parameters.py:348:__exit__] finished initializing model - num_params = 2447, num_elems = 10.73B
+[INFO|2025-09-26 14:21:39] llamafactory.model.model_utils.checkpointing:143 >> Gradient checkpointing enabled.
+[INFO|2025-09-26 14:21:39] llamafactory.model.model_utils.attention:143 >> Using torch SDPA for faster training and inference.
+[INFO|2025-09-26 14:21:39] llamafactory.model.adapter:143 >> DeepSpeed ZeRO3 detected, remaining trainable params in float32.
+[INFO|2025-09-26 14:21:39] llamafactory.model.adapter:143 >> Fine-tuning method: Full
+[INFO|2025-09-26 14:21:39] llamafactory.model.model_utils.visual:143 >> Set vision model not trainable: ['visual.patch_embed', 'visual.blocks', 'audio_tower'].
+[INFO|2025-09-26 14:21:39] llamafactory.model.model_utils.visual:143 >> Set multi model projector not trainable: visual.merger.
+[INFO|2025-09-26 14:21:39] llamafactory.model.loader:143 >> trainable params: 7,615,616,512 || all params: 8,931,813,888 || trainable%: 85.2639
+[2025-09-26 14:21:39,658] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed info: version=0.16.9, git-hash=unknown, git-branch=unknown
+[2025-09-26 14:21:39,659] [INFO] [config.py:735:__init__] Config mesh_device None world_size = 8
+[2025-09-26 14:21:39,675] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Flops Profiler Enabled: False
+[2025-09-26 14:21:39,676] [INFO] [logging.py:107:log_dist] [Rank 0] Using client Optimizer as basic optimizer
+[2025-09-26 14:21:39,676] [INFO] [logging.py:107:log_dist] [Rank 0] Removing param_group that has no 'params' in the basic Optimizer
+[2025-09-26 14:21:39,696] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Basic Optimizer = AdamW
+[2025-09-26 14:21:39,696] [INFO] [utils.py:59:is_zero_supported_optimizer] Checking ZeRO support for optimizer=AdamW type=<class 'torch.optim.adamw.AdamW'>
+[2025-09-26 14:21:39,696] [INFO] [logging.py:107:log_dist] [Rank 0] Creating fp16 ZeRO stage 3 optimizer, MiCS is enabled False, Hierarchical params gather False
+[2025-09-26 14:21:39,696] [INFO] [logging.py:107:log_dist] [Rank 0] Creating torch.float16 ZeRO stage 3 optimizer
+[2025-09-26 14:21:39,887] [INFO] [utils.py:781:see_memory_usage] Stage 3 initialize beginning
+[2025-09-26 14:21:39,890] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 5.01 GB         CA 2.1 GB         Max_CA 5 GB 
+[2025-09-26 14:21:39,890] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 40.26 GB, percent = 2.0%
+[2025-09-26 14:21:39,893] [INFO] [stage3.py:170:__init__] Reduce bucket size 12845056
+[2025-09-26 14:21:39,893] [INFO] [stage3.py:171:__init__] Prefetch bucket size 11560550
+[2025-09-26 14:21:40,038] [INFO] [utils.py:781:see_memory_usage] DeepSpeedZeRoOffload initialize [begin]
+[2025-09-26 14:21:40,038] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 2.08 GB         CA 2.1 GB         Max_CA 2 GB 
+[2025-09-26 14:21:40,038] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 40.26 GB, percent = 2.0%
+Parameter Offload: Total persistent parameters: 1356288 in 726 params
+[2025-09-26 14:21:40,286] [INFO] [utils.py:781:see_memory_usage] DeepSpeedZeRoOffload initialize [end]
+[2025-09-26 14:21:40,287] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 2.08 GB         CA 2.1 GB         Max_CA 2 GB 
+[2025-09-26 14:21:40,287] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 40.27 GB, percent = 2.0%
+[2025-09-26 14:21:40,444] [INFO] [utils.py:781:see_memory_usage] Before creating fp16 partitions
+[2025-09-26 14:21:40,445] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 2.08 GB         CA 2.1 GB         Max_CA 2 GB 
+[2025-09-26 14:21:40,445] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 40.27 GB, percent = 2.0%
+[2025-09-26 14:21:42,362] [INFO] [utils.py:781:see_memory_usage] After creating fp16 partitions: 2
+[2025-09-26 14:21:42,363] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 2.08 GB         CA 2.15 GB         Max_CA 2 GB 
+[2025-09-26 14:21:42,363] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 40.32 GB, percent = 2.0%
+[2025-09-26 14:21:42,531] [INFO] [utils.py:781:see_memory_usage] Before creating fp32 partitions
+[2025-09-26 14:21:42,531] [INFO] [utils.py:782:see_memory_usage] MA 2.08 GB         Max_MA 2.08 GB         CA 2.15 GB         Max_CA 2 GB 
+[2025-09-26 14:21:42,531] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 40.32 GB, percent = 2.0%
+[2025-09-26 14:21:42,733] [INFO] [utils.py:781:see_memory_usage] After creating fp32 partitions
+[2025-09-26 14:21:42,734] [INFO] [utils.py:782:see_memory_usage] MA 5.63 GB         Max_MA 7.4 GB         CA 7.47 GB         Max_CA 7 GB 
+[2025-09-26 14:21:42,734] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 40.33 GB, percent = 2.0%
+[2025-09-26 14:21:42,906] [INFO] [utils.py:781:see_memory_usage] Before initializing optimizer states
+[2025-09-26 14:21:42,906] [INFO] [utils.py:782:see_memory_usage] MA 5.63 GB         Max_MA 5.63 GB         CA 7.47 GB         Max_CA 7 GB 
+[2025-09-26 14:21:42,906] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 40.34 GB, percent = 2.0%
+[2025-09-26 14:21:43,357] [INFO] [utils.py:781:see_memory_usage] After initializing optimizer states
+[2025-09-26 14:21:43,357] [INFO] [utils.py:782:see_memory_usage] MA 5.63 GB         Max_MA 9.18 GB         CA 11.02 GB         Max_CA 11 GB 
+[2025-09-26 14:21:43,357] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 40.36 GB, percent = 2.0%
+[2025-09-26 14:21:43,358] [INFO] [stage3.py:534:_setup_for_real_optimizer] optimizer state initialized
+[2025-09-26 14:21:43,629] [INFO] [utils.py:781:see_memory_usage] After initializing ZeRO optimizer
+[2025-09-26 14:21:43,629] [INFO] [utils.py:782:see_memory_usage] MA 7.43 GB         Max_MA 9.46 GB         CA 11.02 GB         Max_CA 11 GB 
+[2025-09-26 14:21:43,630] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 40.47 GB, percent = 2.0%
+[2025-09-26 14:21:43,630] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Final Optimizer = DeepSpeedZeroOptimizer_Stage3
+[2025-09-26 14:21:43,630] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed using configured LR scheduler = None
+[2025-09-26 14:21:43,630] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed LR Scheduler = None
+[2025-09-26 14:21:43,630] [INFO] [logging.py:107:log_dist] [Rank 0] step=0, skipped=0, lr=[0.0, 0.0], mom=[(0.9, 0.999), (0.9, 0.999)]
+[2025-09-26 14:21:43,632] [INFO] [config.py:1003:print] DeepSpeedEngine configuration:
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   activation_checkpointing_config  {
+    "partition_activations": false, 
+    "contiguous_memory_optimization": false, 
+    "cpu_checkpointing": false, 
+    "number_checkpoints": null, 
+    "synchronize_checkpoint_boundary": false, 
+    "profile": false
+}
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   aio_config ................... {'block_size': 1048576, 'queue_depth': 8, 'intra_op_parallelism': 1, 'single_submit': False, 'overlap_events': True, 'use_gds': False}
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   amp_enabled .................. False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   amp_params ................... False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   autotuning_config ............ {
+    "enabled": false, 
+    "start_step": null, 
+    "end_step": null, 
+    "metric_path": null, 
+    "arg_mappings": null, 
+    "metric": "throughput", 
+    "model_info": null, 
+    "results_dir": "autotuning_results", 
+    "exps_dir": "autotuning_exps", 
+    "overwrite": true, 
+    "fast": true, 
+    "start_profile_step": 3, 
+    "end_profile_step": 5, 
+    "tuner_type": "gridsearch", 
+    "tuner_early_stopping": 5, 
+    "tuner_num_trials": 50, 
+    "model_info_path": null, 
+    "mp_size": 1, 
+    "max_train_batch_size": null, 
+    "min_train_batch_size": 1, 
+    "max_train_micro_batch_size_per_gpu": 1.024000e+03, 
+    "min_train_micro_batch_size_per_gpu": 1, 
+    "num_tuning_micro_batch_sizes": 3
+}
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   bfloat16_enabled ............. False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   bfloat16_immediate_grad_update  True
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   checkpoint_parallel_write_pipeline  False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   checkpoint_tag_validation_enabled  True
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   checkpoint_tag_validation_fail  False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   comms_config ................. <deepspeed.comm.config.DeepSpeedCommsConfig object at 0x1551b9ebba90>
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   communication_data_type ...... None
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   compile_config ............... deepcompile=False free_activation=False offload_activation=False offload_opt_states=False double_buffer=True symmetric_memory=False debug_log=False offload_parameters=False sync_before_reduce=False sync_after_reduce=False sync_before_allgather=False sync_after_allgather=False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   compression_config ........... {'weight_quantization': {'shared_parameters': {'enabled': False, 'quantizer_kernel': False, 'schedule_offset': 0, 'quantize_groups': 1, 'quantize_verbose': False, 'quantization_type': 'symmetric', 'quantize_weight_in_forward': False, 'rounding': 'nearest', 'fp16_mixed_quantize': False, 'quantize_change_ratio': 0.001}, 'different_groups': {}}, 'activation_quantization': {'shared_parameters': {'enabled': False, 'quantization_type': 'symmetric', 'range_calibration': 'dynamic', 'schedule_offset': 1000}, 'different_groups': {}}, 'sparse_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'row_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'head_pruning': {'shared_parameters': {'enabled': False, 'method': 'topk', 'schedule_offset': 1000}, 'different_groups': {}}, 'channel_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'layer_reduction': {'enabled': False}}
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   curriculum_enabled_legacy .... False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   curriculum_params_legacy ..... False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   data_efficiency_config ....... {'enabled': False, 'seed': 1234, 'data_sampling': {'enabled': False, 'num_epochs': 1000, 'num_workers': 0, 'pin_memory': False, 'curriculum_learning': {'enabled': False}, 'dynamic_batching': {'enabled': False, 'lr_scaling_method': 'linear', 'min_batch_size': 1, 'max_batch_size': None, 'sequence_picking_order': 'dataloader', 'verbose': False}}, 'data_routing': {'enabled': False, 'random_ltd': {'enabled': False, 'layer_token_lr_schedule': {'enabled': False}}}}
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   data_efficiency_enabled ...... False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   dataloader_drop_last ......... False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   disable_allgather ............ False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   dump_state ................... False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   dynamic_loss_scale_args ...... {'init_scale': 65536, 'scale_window': 1000, 'delayed_shift': 2, 'consecutive_hysteresis': False, 'min_scale': 1}
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   eigenvalue_enabled ........... False
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   eigenvalue_gas_boundary_resolution  1
+[2025-09-26 14:21:43,632] [INFO] [config.py:1007:print]   eigenvalue_layer_name ........ bert.encoder.layer
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   eigenvalue_layer_num ......... 0
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   eigenvalue_max_iter .......... 100
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   eigenvalue_stability ......... 1e-06
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   eigenvalue_tol ............... 0.01
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   eigenvalue_verbose ........... False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   elasticity_enabled ........... False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   flops_profiler_config ........ {
+    "enabled": false, 
+    "recompute_fwd_factor": 0.0, 
+    "profile_step": 1, 
+    "module_depth": -1, 
+    "top_modules": 1, 
+    "detailed": true, 
+    "output_file": null
+}
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   fp16_auto_cast ............... False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   fp16_enabled ................. True
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   fp16_master_weights_and_gradients  False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   global_rank .................. 0
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   grad_accum_dtype ............. None
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   gradient_accumulation_steps .. 8
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   gradient_clipping ............ 1.0
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   gradient_predivide_factor .... 1.0
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   graph_harvesting ............. False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   hybrid_engine ................ enabled=False max_out_tokens=512 inference_tp_size=1 release_inference_cache=False pin_parameters=True tp_gather_partition_size=8
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   initial_dynamic_scale ........ 65536
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   load_universal_checkpoint .... False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   loss_scale ................... 0
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   memory_breakdown ............. False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   mics_hierarchial_params_gather  False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   mics_shard_size .............. -1
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   monitor_config ............... tensorboard=TensorBoardConfig(enabled=False, output_path='', job_name='DeepSpeedJobName') comet=CometConfig(enabled=False, samples_log_interval=100, project=None, workspace=None, api_key=None, experiment_name=None, experiment_key=None, online=None, mode=None) wandb=WandbConfig(enabled=False, group=None, team=None, project='deepspeed') csv_monitor=CSVConfig(enabled=False, output_path='', job_name='DeepSpeedJobName')
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   nebula_config ................ {
+    "enabled": false, 
+    "persistent_storage_path": null, 
+    "persistent_time_interval": 100, 
+    "num_of_version_in_retention": 2, 
+    "enable_nebula_load": true, 
+    "load_path": null
+}
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   optimizer_legacy_fusion ...... False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   optimizer_name ............... None
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   optimizer_params ............. None
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   pipeline ..................... {'stages': 'auto', 'partition': 'best', 'seed_layers': False, 'activation_checkpoint_interval': 0, 'pipe_partitioned': True, 'grad_partitioned': True}
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   pld_enabled .................. False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   pld_params ................... False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   prescale_gradients ........... False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   scheduler_name ............... None
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   scheduler_params ............. None
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   seq_parallel_communication_data_type  torch.float32
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   sparse_attention ............. None
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   sparse_gradients_enabled ..... False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   steps_per_print .............. inf
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   tensor_parallel_config ....... dtype=torch.float16 autotp_size=0 tp_overlap_comm=False tensor_parallel=TPConfig(tp_size=1, tp_grain_size=1, mpu=None, tp_group=None) injection_policy_tuple=None keep_module_on_host=False replace_with_kernel_inject=False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   timers_config ................ enabled=True synchronized=True
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   train_batch_size ............. 768
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   train_micro_batch_size_per_gpu  12
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   use_data_before_expert_parallel_  False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   use_node_local_storage ....... False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   wall_clock_breakdown ......... False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   weight_quantization_config ... None
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   world_size ................... 8
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   zero_allow_untested_optimizer  True
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   zero_config .................. stage=3 contiguous_gradients=True reduce_scatter=True reduce_bucket_size=12845056 use_multi_rank_bucket_allreduce=True allgather_partitions=True allgather_bucket_size=500000000 overlap_comm=False load_from_fp32_weights=True elastic_checkpoint=False offload_param=None offload_optimizer=None sub_group_size=1000000000 cpu_offload_param=None cpu_offload_use_pin_memory=None cpu_offload=None prefetch_bucket_size=11560550 param_persistence_threshold=35840 model_persistence_threshold=9223372036854775807 max_live_parameters=1000000000 max_reuse_distance=1000000000 gather_16bit_weights_on_model_save=True module_granularity_threshold=0 use_all_reduce_for_fetch_params=False stage3_gather_fp16_weights_on_model_save=False ignore_unused_parameters=True legacy_stage1=False round_robin_gradients=False zero_hpz_partition_size=1 zero_quantized_weights=False zero_quantized_nontrainable_weights=False zero_quantized_gradients=False zeropp_loco_param=None mics_shard_size=-1 mics_hierarchical_params_gather=False memory_efficient_linear=True pipeline_loading_checkpoint=False override_module_apply=True log_trace_cache_warnings=False
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   zero_enabled ................. True
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   zero_force_ds_cpu_optimizer .. True
+[2025-09-26 14:21:43,633] [INFO] [config.py:1007:print]   zero_optimization_stage ...... 3
+[2025-09-26 14:21:43,633] [INFO] [config.py:993:print_user_config]   json = {
+    "train_batch_size": 768, 
+    "train_micro_batch_size_per_gpu": 12, 
+    "gradient_accumulation_steps": 8, 
+    "gradient_clipping": 1.0, 
+    "zero_allow_untested_optimizer": true, 
+    "fp16": {
+        "enabled": true, 
+        "loss_scale": 0, 
+        "loss_scale_window": 1000, 
+        "initial_scale_power": 16, 
+        "hysteresis": 2, 
+        "min_loss_scale": 1
+    }, 
+    "bf16": {
+        "enabled": false
+    }, 
+    "zero_optimization": {
+        "stage": 3, 
+        "overlap_comm": false, 
+        "contiguous_gradients": true, 
+        "sub_group_size": 1.000000e+09, 
+        "reduce_bucket_size": 1.284506e+07, 
+        "stage3_prefetch_bucket_size": 1.156055e+07, 
+        "stage3_param_persistence_threshold": 3.584000e+04, 
+        "stage3_max_live_parameters": 1.000000e+09, 
+        "stage3_max_reuse_distance": 1.000000e+09, 
+        "stage3_gather_16bit_weights_on_model_save": true
+    }, 
+    "steps_per_print": inf
+}
+[2025-09-26 14:22:13,257] [INFO] [loss_scaler.py:190:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 65536, but hysteresis is 2. Reducing hysteresis to 1
+[2025-09-26 14:22:13,258] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+{'loss': 0.7062, 'grad_norm': 0.0, 'learning_rate': 0.0, 'epoch': 0.05}
+[2025-09-26 14:22:26,779] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 65536, reducing to 32768
+[2025-09-26 14:22:26,780] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+{'loss': 0.7253, 'grad_norm': 0.0, 'learning_rate': 0.0, 'epoch': 0.11}
+[2025-09-26 14:22:38,950] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 32768, reducing to 16384
+[2025-09-26 14:22:38,950] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+{'loss': 0.7186, 'grad_norm': 0.0, 'learning_rate': 0.0, 'epoch': 0.16}
+{'loss': 0.7252, 'grad_norm': 23.296649272186183, 'learning_rate': 0.0, 'epoch': 0.21}
+{'loss': 0.7283, 'grad_norm': 23.794252549724078, 'learning_rate': 1e-05, 'epoch': 0.26}
+{'loss': 0.5585, 'grad_norm': 10.117188469130296, 'learning_rate': 2e-05, 'epoch': 0.32}
+{'loss': 0.3861, 'grad_norm': 9.268658153900606, 'learning_rate': 3e-05, 'epoch': 0.37}
+{'loss': 0.2816, 'grad_norm': 9.045181651382746, 'learning_rate': 4e-05, 'epoch': 0.42}
+{'loss': 0.5603, 'grad_norm': 60.24542095869203, 'learning_rate': 5e-05, 'epoch': 0.48}
+{'loss': 0.5271, 'grad_norm': 28.612421392428146, 'learning_rate': 6e-05, 'epoch': 0.53}
+[2025-09-26 14:24:13,983] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 16384, reducing to 8192
+[2025-09-26 14:24:13,983] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+{'loss': 0.3171, 'grad_norm': 28.612421392428146, 'learning_rate': 7e-05, 'epoch': 0.58}
+[2025-09-26 14:24:25,730] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 8192, reducing to 4096
+[2025-09-26 14:24:25,730] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+{'loss': 0.3155, 'grad_norm': 28.612421392428146, 'learning_rate': 7e-05, 'epoch': 0.64}
+[2025-09-26 14:24:37,420] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 4096, reducing to 2048
+[2025-09-26 14:24:37,420] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+{'loss': 0.3275, 'grad_norm': 28.612421392428146, 'learning_rate': 7e-05, 'epoch': 0.69}
+{'loss': 0.3224, 'grad_norm': 62.91458049655612, 'learning_rate': 7e-05, 'epoch': 0.74}
+{'loss': 0.2738, 'grad_norm': 64.25698518869804, 'learning_rate': 8e-05, 'epoch': 0.79}
+{'loss': 0.1941, 'grad_norm': 6.3611456156431725, 'learning_rate': 9e-05, 'epoch': 0.85}
+{'loss': 0.1443, 'grad_norm': 7.96065375178706, 'learning_rate': 0.0001, 'epoch': 0.9}
+{'loss': 0.3699, 'grad_norm': 223.51490051003358, 'learning_rate': 9.996585300715116e-05, 'epoch': 0.95}
+{'loss': 0.1476, 'grad_norm': 223.51490051003358, 'learning_rate': 9.986345866928941e-05, 'epoch': 1.0}
+{'loss': 0.2331, 'grad_norm': 18.199496539015787, 'learning_rate': 9.96929568447637e-05, 'epoch': 1.05}
+{'loss': 0.4747, 'grad_norm': 28.142190577512764, 'learning_rate': 9.94545804185573e-05, 'epoch': 1.11}
+{'loss': 0.553, 'grad_norm': 48.74372849952836, 'learning_rate': 9.91486549841951e-05, 'epoch': 1.16}
+{'loss': 0.392, 'grad_norm': 17.072791415620355, 'learning_rate': 9.877559839902184e-05, 'epoch': 1.21}
+{'loss': 0.244, 'grad_norm': 7.200359396626329, 'learning_rate': 9.833592021345937e-05, 'epoch': 1.26}
+{'loss': 0.0835, 'grad_norm': 9.93358976101834, 'learning_rate': 9.783022097502204e-05, 'epoch': 1.32}
+{'loss': 0.0569, 'grad_norm': 12.249011886874104, 'learning_rate': 9.725919140804099e-05, 'epoch': 1.37}
+{'loss': 0.0466, 'grad_norm': 1.313644899610475, 'learning_rate': 9.662361147021779e-05, 'epoch': 1.42}
+{'loss': 0.0456, 'grad_norm': 0.6594471330586273, 'learning_rate': 9.592434928729616e-05, 'epoch': 1.48}
+{'loss': 0.0455, 'grad_norm': 0.7997274136769913, 'learning_rate': 9.516235996730645e-05, 'epoch': 1.53}
+{'loss': 0.0557, 'grad_norm': 0.4334200788351514, 'learning_rate': 9.43386842960031e-05, 'epoch': 1.58}
+{'loss': 0.0509, 'grad_norm': 7.291043206884964, 'learning_rate': 9.345444731527642e-05, 'epoch': 1.64}
+{'loss': 0.1222, 'grad_norm': 0.8817201027518659, 'learning_rate': 9.251085678648072e-05, 'epoch': 1.69}
+[2025-09-26 14:28:22,419] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 2048, reducing to 1024
+[2025-09-26 14:28:22,420] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+{'loss': 0.128, 'grad_norm': 0.8817201027518659, 'learning_rate': 9.150920154077754e-05, 'epoch': 1.74}
+[2025-09-26 14:28:34,003] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 1024, reducing to 512
+[2025-09-26 14:28:34,003] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+{'loss': 0.1282, 'grad_norm': 0.8817201027518659, 'learning_rate': 9.150920154077754e-05, 'epoch': 1.79}
+[2025-09-26 14:28:45,765] [INFO] [loss_scaler.py:183:update_scale] [deepspeed] OVERFLOW! Rank 0 Skipping step. Attempted loss scale: 512, reducing to 256
+[2025-09-26 14:28:45,765] [INFO] [stage3.py:2026:_loco_err_buf_update] update loco-zero++ error buffer with overflow: True
+{'loss': 0.1239, 'grad_norm': 0.8817201027518659, 'learning_rate': 9.150920154077754e-05, 'epoch': 1.85}
+{'loss': 0.0613, 'grad_norm': 471.2499504113964, 'learning_rate': 9.150920154077754e-05, 'epoch': 1.9}
+{'loss': 0.0488, 'grad_norm': 1.3417947262674252, 'learning_rate': 9.045084971874738e-05, 'epoch': 1.95}
+{'loss': 0.0493, 'grad_norm': 0.3808458544984083, 'learning_rate': 8.933724690167417e-05, 'epoch': 2.0}
+{'loss': 0.0371, 'grad_norm': 0.39715081486002524, 'learning_rate': 8.816991413705516e-05, 'epoch': 2.05}
+{'loss': 0.0416, 'grad_norm': 13.330430351597544, 'learning_rate': 8.695044586103296e-05, 'epoch': 2.11}
+{'loss': 0.0413, 'grad_norm': 0.6693682650442098, 'learning_rate': 8.568050772058762e-05, 'epoch': 2.16}
+{'loss': 0.0357, 'grad_norm': 2.3426550748376, 'learning_rate': 8.436183429846313e-05, 'epoch': 2.21}
+{'loss': 0.0689, 'grad_norm': 0.24930481749133093, 'learning_rate': 8.299622674393614e-05, 'epoch': 2.26}
+{'loss': 0.0506, 'grad_norm': 15.284816361424118, 'learning_rate': 8.158555031266254e-05, 'epoch': 2.32}
+{'loss': 0.044, 'grad_norm': 0.865486393864343, 'learning_rate': 8.013173181896283e-05, 'epoch': 2.37}
+{'loss': 0.0379, 'grad_norm': 0.28602105060704225, 'learning_rate': 7.863675700402526e-05, 'epoch': 2.42}
+{'loss': 0.0364, 'grad_norm': 0.42953958004667253, 'learning_rate': 7.710266782362247e-05, 'epoch': 2.48}
+{'loss': 0.0373, 'grad_norm': 0.7770063571811456, 'learning_rate': 7.553155965904535e-05, 'epoch': 2.53}
+{'loss': 0.0366, 'grad_norm': 0.39884875506013734, 'learning_rate': 7.392557845506432e-05, 'epoch': 2.58}
+{'loss': 0.0393, 'grad_norm': 0.3234930931772157, 'learning_rate': 7.228691778882693e-05, 'epoch': 2.64}
+{'loss': 0.0384, 'grad_norm': 0.6601141586323853, 'learning_rate': 7.061781587369519e-05, 'epoch': 2.69}
+{'loss': 0.0377, 'grad_norm': 0.30316647559831855, 'learning_rate': 6.892055250211552e-05, 'epoch': 2.74}
+{'loss': 0.0338, 'grad_norm': 0.7263158971265417, 'learning_rate': 6.719744593169641e-05, 'epoch': 2.79}
+{'loss': 0.0333, 'grad_norm': 0.27945217648348164, 'learning_rate': 6.545084971874738e-05, 'epoch': 2.85}
+{'loss': 0.0394, 'grad_norm': 0.1954272976270312, 'learning_rate': 6.368314950360415e-05, 'epoch': 2.9}
+{'loss': 0.0342, 'grad_norm': 0.4679539377789434, 'learning_rate': 6.189675975213094e-05, 'epoch': 2.95}
+{'loss': 0.0329, 'grad_norm': 0.27337579435138415, 'learning_rate': 6.009412045785051e-05, 'epoch': 3.0}
+{'loss': 0.0239, 'grad_norm': 0.268513393849584, 'learning_rate': 5.82776938092065e-05, 'epoch': 3.05}
+{'loss': 0.0232, 'grad_norm': 0.4472991229294669, 'learning_rate': 5.644996082651017e-05, 'epoch': 3.11}
+{'loss': 0.0201, 'grad_norm': 0.4264142032169409, 'learning_rate': 5.4613417973165106e-05, 'epoch': 3.16}
+{'loss': 0.0208, 'grad_norm': 0.2794040075770333, 'learning_rate': 5.27705737457985e-05, 'epoch': 3.21}
+{'loss': 0.0215, 'grad_norm': 0.21000896407263686, 'learning_rate': 5.092394524795649e-05, 'epoch': 3.26}
+{'loss': 0.0196, 'grad_norm': 0.3229857692713708, 'learning_rate': 4.907605475204352e-05, 'epoch': 3.32}
+{'loss': 0.0227, 'grad_norm': 0.2912285565719331, 'learning_rate': 4.72294262542015e-05, 'epoch': 3.37}
+{'loss': 0.0179, 'grad_norm': 0.1666141136741788, 'learning_rate': 4.5386582026834906e-05, 'epoch': 3.42}
+{'loss': 0.0197, 'grad_norm': 0.5798014164378481, 'learning_rate': 4.3550039173489845e-05, 'epoch': 3.48}
+{'loss': 0.0221, 'grad_norm': 0.17078873981118572, 'learning_rate': 4.1722306190793495e-05, 'epoch': 3.53}
+{'loss': 0.0195, 'grad_norm': 0.5967851840050165, 'learning_rate': 3.99058795421495e-05, 'epoch': 3.58}
+{'loss': 0.0187, 'grad_norm': 0.703529674053412, 'learning_rate': 3.8103240247869075e-05, 'epoch': 3.64}
+{'loss': 0.0189, 'grad_norm': 0.6817225954161755, 'learning_rate': 3.631685049639586e-05, 'epoch': 3.69}
+{'loss': 0.0183, 'grad_norm': 0.5984165936194927, 'learning_rate': 3.4549150281252636e-05, 'epoch': 3.74}
+{'loss': 0.0199, 'grad_norm': 0.14939795156851474, 'learning_rate': 3.2802554068303596e-05, 'epoch': 3.79}
+{'loss': 0.0178, 'grad_norm': 0.36832100371193666, 'learning_rate': 3.107944749788449e-05, 'epoch': 3.85}
+{'loss': 0.017, 'grad_norm': 0.4583666772112119, 'learning_rate': 2.9382184126304834e-05, 'epoch': 3.9}
+{'loss': 0.0191, 'grad_norm': 0.3406436931670423, 'learning_rate': 2.771308221117309e-05, 'epoch': 3.95}
+{'loss': 0.019, 'grad_norm': 0.441190120560861, 'learning_rate': 2.607442154493568e-05, 'epoch': 4.0}
+{'loss': 0.0147, 'grad_norm': 0.21847162819672808, 'learning_rate': 2.446844034095466e-05, 'epoch': 4.05}
+{'loss': 0.013, 'grad_norm': 0.3924309094712646, 'learning_rate': 2.2897332176377528e-05, 'epoch': 4.11}
+{'loss': 0.0134, 'grad_norm': 0.3754264648279502, 'learning_rate': 2.136324299597474e-05, 'epoch': 4.16}
+{'loss': 0.0131, 'grad_norm': 0.0663268909362455, 'learning_rate': 1.9868268181037185e-05, 'epoch': 4.21}
+{'loss': 0.0142, 'grad_norm': 0.15442910566646448, 'learning_rate': 1.8414449687337464e-05, 'epoch': 4.26}
+{'loss': 0.0128, 'grad_norm': 0.17601263805463827, 'learning_rate': 1.700377325606388e-05, 'epoch': 4.32}
+{'loss': 0.0136, 'grad_norm': 0.18048244528391996, 'learning_rate': 1.5638165701536868e-05, 'epoch': 4.37}
+{'loss': 0.0129, 'grad_norm': 0.13332017502450724, 'learning_rate': 1.4319492279412388e-05, 'epoch': 4.42}
+{'loss': 0.0144, 'grad_norm': 0.124632761118261, 'learning_rate': 1.3049554138967051e-05, 'epoch': 4.48}
+{'loss': 0.0141, 'grad_norm': 0.4977827696666757, 'learning_rate': 1.183008586294485e-05, 'epoch': 4.53}
+{'loss': 0.0133, 'grad_norm': 0.46981547084173564, 'learning_rate': 1.066275309832584e-05, 'epoch': 4.58}
+{'loss': 0.0137, 'grad_norm': 0.3724418873988092, 'learning_rate': 9.549150281252633e-06, 'epoch': 4.64}
+{'loss': 0.013, 'grad_norm': 0.2051430483050707, 'learning_rate': 8.490798459222476e-06, 'epoch': 4.69}
+{'loss': 0.0126, 'grad_norm': 0.372256376296927, 'learning_rate': 7.489143213519301e-06, 'epoch': 4.74}
+{'loss': 0.0128, 'grad_norm': 0.11974870313423912, 'learning_rate': 6.5455526847235825e-06, 'epoch': 4.79}
+{'loss': 0.0134, 'grad_norm': 0.22720162056321927, 'learning_rate': 5.6613157039969055e-06, 'epoch': 4.85}
+{'loss': 0.0132, 'grad_norm': 0.11727655053343856, 'learning_rate': 4.837640032693558e-06, 'epoch': 4.9}
+{'loss': 0.013, 'grad_norm': 0.49849257854583356, 'learning_rate': 4.075650712703849e-06, 'epoch': 4.95}
+{'loss': 0.0125, 'grad_norm': 0.286378507943725, 'learning_rate': 3.376388529782215e-06, 'epoch': 5.0}
